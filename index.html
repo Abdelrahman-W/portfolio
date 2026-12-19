@@ -3,472 +3,1352 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abdelrahman Waleed — WordPress Developer</title>
-<meta name="description" content="Abdelrahman Waleed — WordPress developer in Suez, Egypt. I build, launch and manage WordPress websites for businesses. Open to full-time and freelance projects.">
-<meta name="theme-color" content="#ffffff">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23315BFF'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-weight='900' font-size='18' fill='%23FFFFFF' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<title>Abdelrahman Waleed — WordPress &amp; Plugin Developer</title>
+<meta name="description" content="Abdelrahman Waleed — WordPress and plugin developer in Suez, Egypt. Websites, custom plugins, WooCommerce stores, and production IT operations.">
+<meta name="author" content="Abdelrahman Waleed">
+<meta name="theme-color" content="#050507">
+<meta property="og:title" content="Abdelrahman Waleed — WordPress &amp; Plugin Developer">
+<meta property="og:description" content="WordPress websites and custom plugins crafted with precision. E-commerce, marketplaces, LMS, and production ops.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23050507'/%3E%3Ccircle cx='25' cy='7' r='2.5' fill='%233b82f6'/%3E%3Ctext x='15' y='21' font-family='Arial,sans-serif' font-weight='700' font-size='13' fill='%23f5f5f7' text-anchor='middle'%3EAW%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+(function(){try{var t=localStorage.getItem('aw_theme')||'dark';document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','dark')}})();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Abdelrahman Waleed","jobTitle":"WordPress & Plugin Developer","email":"mailto:abdelrahman959@gmail.com","telephone":"+201274757241","address":{"@type":"PostalAddress","addressLocality":"Suez","addressCountry":"EG"},"knowsAbout":["WordPress","WordPress Plugins","WooCommerce","PHP","JavaScript","Linux","Cloudflare"]}
+</script>
 <style>
+/* ---------- tokens ---------- */
 :root{
-  --bg:#ffffff;--bg1:#f8f9fa;--bg2:#f1f3f5;--bg3:#e9ecef;
-  --line:#dee2e6;--line2:#adb5bd;
-  --text:#212529;--sub:#6c757d;--sub2:#868e96;--hi:#111827;
-  --acc:#315BFF;--acc2:#7290FF;--acc-dim:rgba(49,91,255,.12);--acc-glow:rgba(49,91,255,.2);--acc-on:#ffffff;
-  --terracotta:#D76A4A;--green:#178A65;--green-g:rgba(23,138,101,.1);
-  --r:8px;--wrap:1140px;--hh:64px;
-  --fh:'Inter',system-ui,-apple-system,sans-serif;--fb:'Inter',system-ui,-apple-system,sans-serif;--fm:'Inter',system-ui,-apple-system,sans-serif;--fa:'IBM Plex Sans Arabic',var(--fb);
+  --bg:#050507;
+  --bg2:#0a0b10;
+  --surface:rgba(20,22,30,.72);
+  --surface-solid:#10121a;
+  --surface2:rgba(30,33,46,.65);
+  --ink:#f5f5f7;
+  --ink2:#d2d4dc;
+  --muted:#9898a6;
+  --faint:#636370;
+  --line:rgba(255,255,255,.09);
+  --line2:rgba(255,255,255,.18);
+  --rim:rgba(255,255,255,.14);
+  --acc:#3b82f6;
+  --acc2:#60a5fa;
+  --acc-soft:rgba(59,130,246,.14);
+  --acc-glow:rgba(59,130,246,.24);
+  --ok:#30d158;
+  --ok-soft:rgba(48,209,88,.14);
+  --on-acc:#ffffff;
+  --shadow-3d:0 40px 90px -25px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.12);
+  --shadow-card:0 24px 60px -26px rgba(0,0,0,.8);
+  --wrap:1200px;
+  --hh:62px;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --ff:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --fm:'JetBrains Mono',ui-monospace,SFMono-Regular,monospace;
+  --fa:'IBM Plex Sans Arabic','Inter',sans-serif;
 }
-html[data-theme="dark"]{
-  --bg:#0b0f19;--bg1:#12192b;--bg2:#172138;--bg3:#1e2c47;
-  --line:#2a3852;--line2:#4a5d78;
-  --text:#e8edf4;--sub:#94a3b8;--sub2:#64748b;--hi:#f8fafc;
+html[data-theme="light"]{
+  --bg:#fbfbfd;
+  --bg2:#f2f2f7;
+  --surface:rgba(255,255,255,.86);
+  --surface-solid:#ffffff;
+  --surface2:rgba(242,242,247,.88);
+  --ink:#1d1d1f;
+  --ink2:#3a3a3c;
+  --muted:#6e6e73;
+  --faint:#8e8e93;
+  --line:rgba(0,0,0,.08);
+  --line2:rgba(0,0,0,.16);
+  --rim:rgba(255,255,255,.9);
+  --acc:#0066cc;
+  --acc2:#0071e3;
+  --acc-soft:rgba(0,102,204,.1);
+  --acc-glow:rgba(0,102,204,.16);
+  --ok:#16a34a;
+  --ok-soft:rgba(22,163,74,.12);
+  --shadow-3d:0 36px 80px -24px rgba(15,23,42,.22),0 0 0 1px rgba(0,0,0,.08);
+  --shadow-card:0 20px 50px -24px rgba(15,23,42,.15);
 }
+html[lang="ar"]{--ff:var(--fa)}
+
+/* ---------- base ---------- */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh)+20px);-webkit-text-size-adjust:100%}
-body{font-family:var(--fb);background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 24px);-webkit-text-size-adjust:100%;overflow-x:clip}
+body{
+  font-family:var(--ff);background:var(--bg);color:var(--ink);
+  line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip;
+  transition:background .4s var(--ease),color .4s var(--ease);
+}
+body.lock{overflow:hidden}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:clamp(20px,5vw,48px)}
-:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
-::selection{background:var(--acc);color:var(--acc-on)}
-/* Header */
-.hd{position:fixed;top:0;left:0;right:0;z-index:200;height:var(--hh);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.hd.stuck{background:color-mix(in srgb,var(--bg) 94%,transparent);border-color:var(--line)}
-.hd-in{display:flex;align-items:center;justify-content:space-between;height:var(--hh);gap:16px}
-.logo{display:flex;align-items:center;gap:10px}
-.logo-mark{width:34px;height:34px;border-radius:8px;background:var(--hi);color:var(--bg);display:grid;place-items:center;font-weight:900;font-size:13px}
-.logo-name{font-size:16px;font-weight:800;letter-spacing:-.02em}
-.logo-title{font-size:11px;color:var(--sub);margin-top:1px}
+::selection{background:var(--acc);color:#fff}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:8px}
+.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:clamp(20px,4vw,44px)}
+.skip{position:fixed;top:-70px;inset-inline-start:16px;z-index:500;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:13px;font-weight:600;transition:top .25s}
+.skip:focus{top:12px}
+
+/* ---------- interactive ambient 3D space canvas ---------- */
+#spaceCanvas{
+  position:fixed;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none;
+}
+.ambient-glow{
+  position:fixed;inset-block-start:-220px;inset-inline-start:50%;translate:-50% 0;
+  width:min(1100px,100vw);height:540px;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse 60% 50% at 50% 25%,var(--acc-glow),transparent 72%);
+  filter:blur(40px);
+}
+
+/* ---------- progress ---------- */
+.progress{position:fixed;inset-block-start:0;inset-inline:0;height:2px;background:linear-gradient(90deg,var(--acc),var(--acc2));transform:scaleX(0);transform-origin:0 50%;z-index:400;pointer-events:none}
+html[dir="rtl"] .progress{transform-origin:100% 50%}
+
+/* ---------- header (Apple frosted pill bar) ---------- */
+.hd{
+  position:fixed;inset-block-start:0;inset-inline:0;z-index:300;height:var(--hh);
+  background:color-mix(in srgb,var(--bg) 72%,transparent);
+  backdrop-filter:blur(22px) saturate(180%);
+  -webkit-backdrop-filter:blur(22px) saturate(180%);
+  border-bottom:1px solid var(--line);
+}
+.hd-in{display:flex;align-items:center;justify-content:space-between;gap:14px;height:100%}
+.logo{display:inline-flex;align-items:center;gap:10px;min-width:0}
+.logo-mark{
+  width:32px;height:32px;border-radius:9px;
+  background:linear-gradient(145deg,var(--surface-solid),var(--surface2));
+  border:1px solid var(--line2);box-shadow:inset 0 1px 0 var(--rim);
+  display:grid;place-items:center;font-family:var(--fm);font-size:11.5px;font-weight:700;
+  color:var(--ink);flex:0 0 auto;
+}
+.logo-name{font-size:14px;font-weight:600;letter-spacing:-.02em;white-space:nowrap}
 .nav{display:flex;align-items:center;gap:4px}
-.nav a{font-size:13px;font-weight:600;color:var(--sub);padding:7px 14px;border-radius:6px;transition:color .2s,background .2s}
-.nav a:hover{color:var(--text);background:var(--bg1)}
-.nav a.on{background:var(--acc);color:var(--acc-on)}
-.tools{display:flex;align-items:center;gap:8px}
-.t-btn{height:36px;border-radius:7px;border:1px solid var(--line);background:var(--bg1);color:var(--sub);display:inline-flex;align-items:center;justify-content:center;padding:0 13px;font-size:12px;font-weight:700;transition:border-color .2s,color .2s,box-shadow .2s}
-.t-btn:hover{border-color:var(--acc);color:var(--acc);box-shadow:0 0 14px var(--acc-dim)}
-.t-btn.icon{width:36px;padding:0}
-.t-btn.icon svg{width:16px;height:16px}
-.cta-btn{height:36px;padding:0 18px;border-radius:7px;background:var(--acc);color:var(--acc-on);font-size:13px;font-weight:700;display:inline-flex;align-items:center;gap:7px;transition:opacity .2s,transform .2s,box-shadow .2s}
-.cta-btn:hover{opacity:.92;transform:translateY(-1px);box-shadow:0 8px 22px var(--acc-glow)}
+.nav a{
+  font-size:13px;font-weight:500;color:var(--muted);padding:6px 12px;border-radius:999px;
+  transition:color .2s,background .2s;
+}
+.nav a:hover{color:var(--ink)}
+.nav a.on{color:var(--ink);background:var(--surface2)}
+.tools{display:flex;align-items:center;gap:7px}
+.tool{
+  height:32px;min-width:32px;padding:0 10px;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface);
+  font-family:var(--fm);font-size:11px;font-weight:600;color:var(--ink2);
+  display:inline-flex;align-items:center;justify-content:center;
+  transition:border-color .2s,color .2s,background .2s;
+}
+.tool:hover{border-color:var(--line2);color:var(--ink)}
+.tool.icon{width:32px;padding:0}
+.tool svg{width:14px;height:14px}
+.hd-cta{
+  height:32px;padding:0 14px;border-radius:999px;
+  background:var(--acc);color:var(--on-acc);font-size:12.5px;font-weight:600;
+  display:inline-flex;align-items:center;gap:5px;white-space:nowrap;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.25);
+  transition:transform .2s var(--ease),background .2s;
+}
+.hd-cta:hover{background:var(--acc2);transform:translateY(-1px)}
 .burger{display:none}
-@media(max-width:760px){.nav,.cta-btn{display:none}.burger{display:grid;place-items:center}}
-/* Drawer */
-.dw{position:fixed;inset:0;z-index:180;background:var(--bg);display:flex;flex-direction:column;justify-content:center;padding:0 24px;transform:translateY(-100%);transition:transform .4s cubic-bezier(.77,0,.18,1);pointer-events:none}
-.dw.open{transform:translateY(0);pointer-events:auto}
-.dw a{display:block;padding:18px 0;border-bottom:1px solid var(--line);font-size:30px;font-weight:900;color:var(--text)}
-.dw a:hover{color:var(--acc)}
-.dw-foot{margin-top:28px;font-size:13px;color:var(--sub);display:flex;flex-direction:column;gap:6px}
-.dw-foot a:hover{color:var(--acc)}
-/* Hero */
-.hero{min-height:min(100svh,900px);display:flex;align-items:center;position:relative;padding:calc(var(--hh)+56px) 0 72px}
-.hero .wrap{max-width:100%}
-.hero-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,460px);gap:clamp(32px,8vw,96px);align-items:center}
-.hero-eyebrow{font-size:11px;font-weight:800;color:var(--acc);letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px;display:flex;align-items:center;gap:8px}
-.badge-dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 10px rgba(23,138,101,.6)}
-h1.hero-title{font-family:var(--fh);font-size:clamp(40px,7vw,72px);font-weight:800;line-height:1.05;letter-spacing:-.03em;margin-bottom:14px}
-.hero-title .acc{color:var(--acc)}
-.hero-lede{font-size:clamp(16px,1.4vw,19px);line-height:1.7;color:var(--sub);max-width:60ch;margin-bottom:24px}
-.hero-lede b{color:var(--text);font-weight:600}
-.hero-acts{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 22px;border-radius:7px;font-size:14px;font-weight:600;border:1px solid transparent;transition:all .22s;cursor:pointer}
-.btn svg{width:15px;height:15px}
-.btn-primary{background:var(--acc);color:var(--acc-on)}
-.btn-primary:hover{opacity:.92;transform:translateY(-1px)}
-.btn-ghost{background:transparent;color:var(--text);border-color:var(--line)}
-.btn-ghost:hover{border-color:var(--acc);color:var(--acc);background:var(--acc-dim)}
-.hero-hire{font-size:14px;color:var(--sub);max-width:60ch;line-height:1.65}
-.hero-stats{display:flex;gap:32px;margin-top:28px;padding-top:20px;border-top:1px solid var(--line);flex-wrap:wrap}
-.hero-stat b{display:block;font-size:26px;font-weight:900;color:var(--hi);line-height:1;letter-spacing:-.02em}
-.hero-stat span{font-size:10.5px;color:var(--sub);margin-top:4px;display:block;text-transform:uppercase;letter-spacing:.12em}
-.avatar-wrap{width:100%;max-width:420px;height:460px;position:relative;margin-inline:auto;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--bg2);box-shadow:0 20px 50px rgba(0,0,0,.08)}
-/* Sections */
-.sec{padding:clamp(70px,10vw,140px) 0;border-top:1px solid var(--line);position:relative}
-.sec-kicker{font-size:11px;font-weight:800;color:var(--acc);letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
-.sec-h{font-family:var(--fh);font-size:clamp(30px,4.5vw,46px);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-bottom:10px}
-.sec-h em{font-style:normal;color:var(--acc)}
-.sec-sub{font-size:17px;color:var(--sub);max-width:62ch;line-height:1.7;margin-bottom:34px}
-/* Work */
-.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-@media(max-width:700px){.work-grid{grid-template-columns:1fr}}
-.wc{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--bg1);transition:transform .25s,box-shadow .25s}
-.wc:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,.08)}
-.wc-img{aspect-ratio:16/9;overflow:hidden;background:var(--bg2)}
-.wc-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
-.wc:hover .wc-img img{transform:scale(1.03)}
-.wc-body{padding:18px}
-.wc-kind{font-size:10px;font-weight:700;color:var(--acc);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
-.wc-name{font-size:18px;font-weight:700;margin-bottom:6px}
-.wc-desc{font-size:13px;color:var(--sub);line-height:1.55;margin-bottom:10px}
-.wc-tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px}
-.wc-tag{font-size:9.5px;padding:3px 8px;border-radius:4px;background:var(--bg2);color:var(--sub);border:1px solid var(--line)}
-.wc-link{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--acc)}
-.wc-link svg{width:13px;height:13px}
-/* Services */
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-@media(max-width:760px){.svc-grid{grid-template-columns:1fr}}
-.sc{border:1px solid var(--line);border-radius:var(--r);padding:22px 20px;background:var(--bg1)}
-.sc h3{font-size:17px;font-weight:700;margin-bottom:7px}
-.sc p{font-size:13px;color:var(--sub);line-height:1.6;margin-bottom:12px}
-.sc ul{list-style:none;display:flex;flex-direction:column;gap:6px}
-.sc li{font-size:12px;color:var(--sub);display:flex;align-items:center;gap:6px}
-.sc li::before{content:"✓";color:var(--green);font-weight:800}
-/* About */
-.about{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
-@media(max-width:760px){.about{grid-template-columns:1fr}}
-.about p{font-size:15.5px;color:var(--sub);line-height:1.75;margin-bottom:12px}
-.about p b{color:var(--text);font-weight:600}
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
-.fact{padding:14px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg1)}
-.fact-label{font-size:9.5px;color:var(--acc);font-weight:800;text-transform:uppercase;letter-spacing:.08em}
-.fact-val{font-size:14px;font-weight:700;margin-top:4px}
-.timeline{display:flex;flex-direction:column;gap:18px}
-.ti{position:relative;padding-left:20px;border-left:2px solid var(--line)}
-html[dir="rtl"] .ti{padding-left:0;padding-right:20px;border-left:none;border-right:2px solid var(--line)}
-.ti.now{border-color:var(--acc)}
-.ti-role{font-size:16px;font-weight:700}
-.ti-org{font-size:12px;color:var(--sub2);margin:2px 0 4px}
-.ti-desc{font-size:13px;color:var(--sub);line-height:1.6}
-/* Testimonials */
-.test-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-@media(max-width:700px){.test-grid{grid-template-columns:1fr}}
-.tc{border:1px solid var(--line);border-radius:var(--r);padding:20px;background:var(--bg1)}
-.tc p{font-size:13.5px;color:var(--sub);line-height:1.6;margin-bottom:12px}
-.tc-name{font-size:13px;font-weight:700;color:var(--text)}
-.tc-org{font-size:11px;color:var(--sub2);font-family:var(--fm)}
-/* Contact */
-.ct{text-align:center;padding:clamp(70px,10vw,140px) 0;border-top:1px solid var(--line)}
-.ct h2{font-family:var(--fh);font-size:clamp(34px,5vw,56px);font-weight=800;letter-spacing:-.02em;margin-bottom:10px}
-.ct h2 em{font-style:normal;color:var(--acc)}
-.ct p{font-size:17px;color:var(--sub);margin-bottom:24px}
-.ct-acts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:26px}
-.ct-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;font-size:13px;color:var(--sub)}
-.ct-links a,.ct-links span{padding:7px 14px;border:1px solid var(--line2);border-radius:6px;background:var(--bg1)}
-.ct-links a:hover{border-color:var(--acc);color:var(--acc)}
-/* Footer */
-.ft{border-top:1px solid var(--line);padding:22px 0;text-align:center;font-size:12px;color:var(--sub2)}
-/* Responsive */
-@media(max-width:860px){.hero-inner{grid-template-columns:1fr;gap:36px}}
-@media(max-width:480px){h1.hero-title{font-size:clamp(34px,12vw,60px)}.ct-acts{flex-direction:column;align-items:center}}
-.rv{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.22,.75,.2,1),transform .7s cubic-bezier(.22,.75,.2,1);transition-delay:var(--d,0s)}
-.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important}*{animation-duration:.001ms!important;transition-duration:.001ms!important}}
+@media(max-width:920px){.nav,.hd-cta{display:none}.burger{display:inline-flex}}
+
+/* ---------- drawer ---------- */
+.drawer{
+  position:fixed;inset:0;z-index:290;
+  background:color-mix(in srgb,var(--bg) 96%,transparent);
+  backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);
+  padding:calc(var(--hh) + 28px) clamp(24px,6vw,48px) 32px;
+  display:flex;flex-direction:column;justify-content:space-between;
+  transform:translateY(-102%);transition:transform .45s var(--ease);visibility:hidden;
+}
+.drawer.open{transform:none;visibility:visible}
+.drawer-nav{display:flex;flex-direction:column}
+.d-link{
+  display:flex;align-items:center;justify-content:space-between;
+  font-size:clamp(26px,7vw,38px);font-weight:600;letter-spacing:-.03em;
+  padding:14px 0;border-bottom:1px solid var(--line);transition:color .2s;
+}
+html[lang="ar"] .d-link{letter-spacing:0}
+.d-link:hover{color:var(--acc)}
+.drawer-foot{display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted)}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  height:44px;padding:0 22px;border-radius:999px;font-size:14px;font-weight:600;
+  border:1px solid transparent;white-space:nowrap;
+  transition:transform .22s var(--ease),background .22s,border-color .22s,box-shadow .22s;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:scale(.97)}
+.btn-acc{
+  background:var(--acc);color:var(--on-acc);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 12px 30px -10px var(--acc-glow);
+}
+.btn-acc:hover{background:var(--acc2)}
+.btn-glass{
+  background:var(--surface);border-color:var(--line2);color:var(--ink);
+  backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 var(--rim);
+}
+.btn-glass:hover{border-color:var(--acc);background:var(--surface2)}
+.arr{transition:transform .22s var(--ease)}
+html[dir="rtl"] .arr{transform:scaleX(-1)}
+
+/* ---------- hero + 3D coverflow stage ---------- */
+.hero{
+  position:relative;padding:calc(var(--hh) + clamp(24px,3.5vw,44px)) 0 clamp(44px,5vw,72px);
+  text-align:center;
+}
+.hero-pill{
+  display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;
+  background:var(--surface);border:1px solid var(--line);
+  backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 var(--rim);
+  font-size:12px;font-weight:500;color:var(--ink2);
+}
+.hero-pill .dot{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px var(--ok-soft)}
+.hero-title{
+  font-size:clamp(34px,4.8vw,64px);font-weight:700;line-height:1.05;letter-spacing:-.04em;
+  margin:18px auto 14px;max-width:18ch;text-wrap:balance;
+  background:linear-gradient(180deg,var(--ink) 40%,var(--muted) 125%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+html[lang="ar"] .hero-title{line-height:1.22;letter-spacing:0;max-width:20ch}
+.hero-sub{
+  font-size:clamp(15px,1.4vw,18px);color:var(--muted);max-width:56ch;
+  margin:0 auto 24px;line-height:1.65;
+}
+.hero-acts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:clamp(28px,4vw,46px)}
+
+/* 3D Coverflow Stage */
+.stage-wrap{
+  position:relative;max-width:1120px;margin-inline:auto;
+  perspective:1500px;perspective-origin:50% 45%;
+}
+.stage-track{
+  position:relative;height:clamp(260px,36vw,430px);
+  transform-style:preserve-3d;
+}
+.cflow-card{
+  position:absolute;top:0;left:50%;
+  width:min(680px,82vw);aspect-ratio:16/10;
+  border-radius:18px;overflow:hidden;
+  background:var(--surface-solid);
+  border:1px solid var(--line2);
+  box-shadow:var(--shadow-3d);
+  transform-style:preserve-3d;
+  transition:transform .7s var(--ease),opacity .6s var(--ease),filter .6s var(--ease),border-color .3s;
+  cursor:pointer;
+  will-change:transform,opacity;
+}
+.cflow-card img{width:100%;height:100%;object-fit:cover;object-position:top;pointer-events:none}
+.cflow-gloss{
+  position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(125deg,rgba(255,255,255,.16) 0%,transparent 38%,transparent 100%);
+  opacity:.55;
+}
+.cflow-bar{
+  position:absolute;inset-inline:14px;inset-block-end:14px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:11px 16px;border-radius:12px;
+  background:rgba(8,9,14,.76);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border:1px solid rgba(255,255,255,.14);color:#f5f5f7;
+  opacity:0;transform:translateY(8px);transition:opacity .35s var(--ease),transform .35s var(--ease);
+}
+.cflow-card.is-center .cflow-bar{opacity:1;transform:none}
+.cflow-info{text-align:start;min-width:0}
+.cflow-title{font-size:14px;font-weight:600;line-height:1.2}
+.cflow-sub{font-family:var(--fm);font-size:11px;color:#a1a4b3;margin-top:2px;direction:ltr}
+.cflow-cta{
+  padding:7px 13px;border-radius:999px;background:var(--acc);color:#fff;
+  font-size:12px;font-weight:600;white-space:nowrap;flex:0 0 auto;
+  transition:background .2s;
+}
+.cflow-cta:hover{background:var(--acc2)}
+
+/* Stage Controls */
+.stage-nav{
+  display:flex;align-items:center;justify-content:center;gap:12px;margin-top:20px;flex-wrap:wrap;
+}
+.stage-arrow{
+  width:36px;height:36px;border-radius:999px;border:1px solid var(--line2);
+  background:var(--surface);backdrop-filter:blur(12px);color:var(--ink);
+  display:grid;place-items:center;font-size:14px;transition:border-color .2s,background .2s;
+}
+.stage-arrow:hover{border-color:var(--acc);background:var(--surface2)}
+html[dir="rtl"] .stage-arrow{transform:scaleX(-1)}
+.stage-pills{
+  display:inline-flex;flex-wrap:wrap;justify-content:center;gap:6px;
+  padding:4px;border-radius:999px;background:var(--surface);border:1px solid var(--line);
+  backdrop-filter:blur(14px);
+}
+.stage-pill{
+  padding:6px 13px;border-radius:999px;font-size:12px;font-weight:500;color:var(--muted);
+  transition:background .25s,color .25s;
+}
+.stage-pill:hover{color:var(--ink)}
+.stage-pill.on{background:var(--ink);color:var(--bg);font-weight:600}
+
+/* ---------- sections ---------- */
+.sec{position:relative;padding:clamp(72px,9vw,128px) 0;border-top:1px solid var(--line)}
+.sec-head{text-align:center;max-width:700px;margin:0 auto clamp(40px,5.5vw,68px)}
+.kicker{
+  display:inline-block;font-family:var(--fm);font-size:11.5px;font-weight:600;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--acc2);margin-bottom:12px;
+}
+html[lang="ar"] .kicker{font-family:var(--fa);letter-spacing:0}
+.sec-h{
+  font-size:clamp(30px,4.2vw,52px);font-weight:700;line-height:1.08;letter-spacing:-.035em;
+  text-wrap:balance;
+}
+html[lang="ar"] .sec-h{line-height:1.25;letter-spacing:0}
+.sec-sub{margin-top:14px;color:var(--muted);font-size:clamp(15px,1.4vw,17.5px);line-height:1.65}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .75s var(--ease),transform .75s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- scroll-driven 3D project showcases ---------- */
+.showcase-list{display:flex;flex-direction:column;gap:clamp(44px,6vw,84px)}
+.showcase{
+  display:grid;grid-template-columns:1.18fr .82fr;gap:clamp(24px,4vw,52px);
+  align-items:center;padding:clamp(18px,2.5vw,28px);border-radius:26px;
+  background:var(--surface);border:1px solid var(--line);
+  backdrop-filter:blur(20px);box-shadow:var(--shadow-card),inset 0 1px 0 var(--rim);
+}
+.showcase.flip .sc-media{order:2}
+.showcase.flip .sc-body{order:1}
+.sc-media-wrap{perspective:1200px}
+.sc-media{
+  position:relative;display:block;border-radius:16px;overflow:hidden;
+  border:1px solid var(--line2);background:var(--bg2);
+  box-shadow:var(--shadow-3d);
+  transform-style:preserve-3d;
+  transition:transform .45s var(--ease),border-color .3s;
+  will-change:transform;
+}
+.sc-media:hover{border-color:var(--acc)}
+.sc-media img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;transition:transform .6s var(--ease)}
+.sc-media:hover img{transform:scale(1.025)}
+.sc-shine{
+  position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(500px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.16),transparent 45%);
+  opacity:0;transition:opacity .3s;
+}
+.sc-media:hover .sc-shine{opacity:1}
+
+.sc-body{padding-inline:clamp(4px,1.5vw,16px)}
+.sc-num{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--fm);font-size:11.5px;font-weight:600;color:var(--acc2);
+  padding:4px 10px;border-radius:999px;background:var(--acc-soft);margin-bottom:14px;
+}
+html[lang="ar"] .sc-num{font-family:var(--fa)}
+.sc-title{font-size:clamp(26px,3vw,36px);font-weight:700;letter-spacing:-.03em;line-height:1.15;margin-bottom:10px}
+html[lang="ar"] .sc-title{letter-spacing:0}
+.sc-desc{font-size:15px;color:var(--muted);line-height:1.7;margin-bottom:18px}
+.sc-tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}
+.sc-tags span{
+  font-family:var(--fm);font-size:11.5px;padding:5px 11px;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface2);color:var(--ink2);
+}
+html[lang="ar"] .sc-tags span{font-family:var(--fa)}
+.sc-link{
+  display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--acc2);
+  transition:gap .25s var(--ease);
+}
+.sc-link:hover{gap:12px}
+
+/* ---------- capabilities: interactive 3D tilt glass + live switcher ---------- */
+.cap-tabs{
+  display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:28px;
+}
+.cap-tab{
+  padding:9px 18px;border-radius:999px;border:1px solid var(--line);
+  background:var(--surface);font-size:13px;font-weight:600;color:var(--muted);
+  backdrop-filter:blur(12px);transition:all .25s var(--ease);
+}
+.cap-tab:hover{color:var(--ink);border-color:var(--line2)}
+.cap-tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+.cap-stage{
+  display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch;
+  padding:clamp(22px,3vw,34px);border-radius:26px;
+  background:var(--surface);border:1px solid var(--line);
+  backdrop-filter:blur(22px);box-shadow:var(--shadow-card),inset 0 1px 0 var(--rim);
+  margin-bottom:24px;
+}
+.cap-stage-copy{display:flex;flex-direction:column;justify-content:center;gap:14px}
+.cap-badge{
+  align-self:flex-start;font-family:var(--fm);font-size:11px;font-weight:600;
+  color:var(--acc2);background:var(--acc-soft);padding:4px 10px;border-radius:999px;
+  direction:ltr;unicode-bidi:isolate;
+}
+.cap-stage-copy h3{font-size:clamp(24px,2.6vw,32px);font-weight:700;letter-spacing:-.025em}
+.cap-stage-copy p{font-size:15px;color:var(--muted);line-height:1.7}
+.cap-points{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.cap-points li{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--ink2)}
+.cap-points li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ok);flex:0 0 auto}
+
+.cap-terminal{
+  border-radius:16px;padding:20px;background:#08090e;
+  border:1px solid rgba(255,255,255,.12);color:#d6dae6;
+  font-family:var(--fm);font-size:12.5px;line-height:1.8;
+  display:flex;flex-direction:column;
+  direction:ltr;text-align:left;overflow-x:auto;
+}
+.cap-term-head{
+  display:flex;align-items:center;justify-content:space-between;
+  padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid rgba(255,255,255,.1);
+  font-size:11px;color:#7e8599;
+}
+.cap-term-status{color:#30d158;font-weight:600}
+.cap-term-code{white-space:pre-wrap}
+
+/* 4 glass tilt pillars */
+.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tilt-card{
+  position:relative;padding:22px;border-radius:20px;
+  background:var(--surface);border:1px solid var(--line);
+  backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 var(--rim);
+  transform-style:preserve-3d;transition:transform .28s var(--ease),border-color .28s;
+  text-align:start;
+}
+.tilt-card:hover,.tilt-card.on{border-color:var(--acc)}
+.tilt-num{font-family:var(--fm);font-size:11px;font-weight:600;color:var(--acc2);margin-bottom:12px;display:block}
+.tilt-card h4{font-size:16.5px;font-weight:650;margin-bottom:6px}
+.tilt-card p{font-size:13px;color:var(--muted);line-height:1.6}
+
+/* ---------- process ---------- */
+.proc-rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.proc-step{
+  padding:24px;border-radius:20px;background:var(--surface);border:1px solid var(--line);
+  backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 var(--rim);
+  transition:transform .25s var(--ease),border-color .25s;
+}
+.proc-step:hover{transform:translateY(-4px);border-color:var(--line2)}
+.proc-n{
+  width:34px;height:34px;border-radius:10px;background:var(--acc-soft);color:var(--acc2);
+  display:grid;place-items:center;font-family:var(--fm);font-size:12px;font-weight:700;margin-bottom:16px;
+}
+.proc-step h3{font-size:18px;font-weight:650;margin-bottom:8px}
+.proc-step p{font-size:13.5px;color:var(--muted);line-height:1.65}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:start}
+.glass-panel{
+  padding:clamp(24px,3vw,34px);border-radius:24px;
+  background:var(--surface);border:1px solid var(--line);
+  backdrop-filter:blur(20px);box-shadow:var(--shadow-card),inset 0 1px 0 var(--rim);
+}
+.about-p{font-size:15.5px;color:var(--muted);line-height:1.75;margin-bottom:14px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:22px 0}
+.fact{padding:14px 16px;border-radius:14px;background:var(--surface2);border:1px solid var(--line)}
+.fact span{display:block;font-family:var(--fm);font-size:10.5px;color:var(--acc2);text-transform:uppercase}
+html[lang="ar"] .fact span{font-family:var(--fa)}
+.fact b{display:block;margin-top:4px;font-size:14px;font-weight:600}
+.stack-pills{display:flex;flex-wrap:wrap;gap:6px}
+.stack-pills span{
+  font-family:var(--fm);font-size:11px;padding:5px 11px;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface2);color:var(--ink2);
+}
+
+.exp-stack{display:flex;flex-direction:column;gap:14px}
+.exp-card{
+  padding:22px 24px;border-radius:20px;background:var(--surface);border:1px solid var(--line);
+  backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 var(--rim);
+}
+.exp-card.now{border-color:color-mix(in srgb,var(--acc) 45%,var(--line))}
+.exp-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.exp-top h3{font-size:16.5px;font-weight:650}
+.exp-badge{font-family:var(--fm);font-size:10.5px;font-weight:600;color:var(--ok);background:var(--ok-soft);padding:3px 9px;border-radius:999px}
+html[lang="ar"] .exp-badge{font-family:var(--fa)}
+.exp-org{font-size:12.5px;color:var(--faint);margin-bottom:8px}
+.exp-desc{font-size:13.5px;color:var(--muted);line-height:1.65}
+
+/* ---------- contact ---------- */
+.contact-sec{padding:clamp(64px,8vw,120px) 0;border-top:1px solid var(--line)}
+.contact-panel{
+  position:relative;overflow:hidden;text-align:center;
+  padding:clamp(48px,7vw,88px) clamp(22px,5vw,56px);border-radius:30px;
+  background:var(--surface);border:1px solid var(--line2);
+  backdrop-filter:blur(24px);box-shadow:var(--shadow-3d),inset 0 1px 0 var(--rim);
+}
+.contact-panel::before{
+  content:"";position:absolute;top:-140px;left:50%;translate:-50% 0;
+  width:700px;height:340px;background:radial-gradient(closest-side,var(--acc-glow),transparent 72%);
+  pointer-events:none;
+}
+.contact-panel>*{position:relative;z-index:1}
+.contact-h{
+  font-size:clamp(32px,5vw,58px);font-weight:700;letter-spacing:-.04em;line-height:1.06;
+  max-width:16ch;margin:16px auto 14px;text-wrap:balance;
+}
+html[lang="ar"] .contact-h{line-height:1.25;letter-spacing:0}
+.contact-sub{color:var(--muted);font-size:16px;max-width:52ch;margin:0 auto 28px}
+.contact-acts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:24px}
+.copy-row{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.copy-pill{
+  display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface2);
+  font-family:var(--fm);font-size:12px;color:var(--ink2);transition:border-color .2s,color .2s;
+}
+.copy-pill:hover{border-color:var(--acc);color:var(--ink)}
+.copy-pill.copied{border-color:var(--ok);color:var(--ok)}
+
+/* ---------- footer ---------- */
+.ft{border-top:1px solid var(--line);padding:26px 0;font-size:12.5px;color:var(--muted)}
+.ft-in{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.ft-links{display:flex;flex-wrap:wrap;gap:16px}
+.ft-links a:hover{color:var(--acc2)}
+
+/* ---------- responsive ---------- */
+@media(max-width:980px){
+  .showcase,.showcase.flip{grid-template-columns:1fr}
+  .showcase.flip .sc-media{order:0}
+  .showcase.flip .sc-body{order:0}
+  .cap-stage{grid-template-columns:1fr}
+  .pillars{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proc-rail{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .about-grid{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .cflow-card{width:88vw}
+  .cflow-bar{inset-inline:8px;inset-block-end:8px;padding:8px 10px;gap:8px}
+  .cflow-title{font-size:12.5px}
+  .cflow-sub{font-size:10px}
+  .cflow-cta{padding:6px 10px;font-size:11px}
+  .pillars,.proc-rail,.facts{grid-template-columns:1fr}
+  .hero-acts,.contact-acts{flex-direction:column;align-items:stretch}
+  .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  *{transition-duration:.001ms!important;animation-duration:.001ms!important}
+}
 </style>
 </head>
 <body>
+<canvas id="spaceCanvas" aria-hidden="true"></canvas>
+<div class="ambient-glow" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
-<canvas id="signal-field" aria-hidden="true" style="position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.35"></canvas>
-
-<header class="hd" id="hd">
+<header class="hd">
   <div class="wrap hd-in">
-    <a class="logo" href="#top"><span class="logo-mark">AW</span><span><span class="logo-name">Abdelrahman Waleed</span><span class="logo-title" data-i18n="mark.sub">WordPress · IT Ops</span></span></a>
-    <nav class="nav"><a href="#work" data-i18n="nav.work">Work</a><a href="#services" data-i18n="nav.svc">Services</a><a href="#about" data-i18n="nav.about">About</a><a href="#contact" data-i18n="nav.contact">Contact</a></nav>
+    <a class="logo" href="#top" aria-label="Abdelrahman Waleed">
+      <span class="logo-mark">AW</span>
+      <span class="logo-name">Abdelrahman Waleed</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#capabilities" data-i18n="nav.services">Capabilities</a>
+      <a href="#process" data-i18n="nav.process">Process</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
     <div class="tools">
-      <button class="t-btn" id="langBtn" aria-label="Switch language"><span id="langTxt">AR</span></button>
-      <button class="t-btn icon" id="themeBtn" aria-label="Toggle theme"><svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.7 17.7l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
-      <a class="cta-btn" href="#contact" data-i18n="nav.cta">Let's talk</a>
-      <button class="t-btn icon burger" id="menuBtn" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 17h16"/></svg></button>
+      <button class="tool" id="langBtn" type="button" aria-label="Switch language"><span id="langTxt">AR</span></button>
+      <button class="tool icon" id="themeBtn" type="button" aria-label="Toggle theme">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <a class="hd-cta" href="#contact" data-i18n="nav.talk">Let's talk</a>
+      <button class="tool icon burger" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 17h16"/></svg>
+      </button>
     </div>
   </div>
 </header>
 
-<div class="dw" id="dw">
-  <a href="#work" data-i18n="nav.work">Work</a>
-  <a href="#services" data-i18n="nav.svc">Services</a>
-  <a href="#about" data-i18n="nav.about">About</a>
-  <a href="#contact" data-i18n="nav.contact">Contact</a>
-  <div class="dw-foot"><a href="mailto:abdelrahman959@gmail.com">abdelrahman959@gmail.com</a><a href="tel:+201274757241">+20 127 475 7241</a></div>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav class="drawer-nav" aria-label="Mobile">
+    <a class="d-link" href="#work" data-i18n="nav.work">Work</a>
+    <a class="d-link" href="#capabilities" data-i18n="nav.services">Capabilities</a>
+    <a class="d-link" href="#process" data-i18n="nav.process">Process</a>
+    <a class="d-link" href="#about" data-i18n="nav.about">About</a>
+    <a class="d-link" href="#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="drawer-foot">
+    <a href="mailto:abdelrahman959@gmail.com">abdelrahman959@gmail.com</a>
+    <a href="tel:+201274757241" dir="ltr">+20 127 475 7241</a>
+    <span data-i18n="hero.statusSub">Suez, Egypt · GMT+2</span>
+  </div>
 </div>
 
-<main>
-<!-- HERO -->
-<section class="hero" id="top">
-  <div class="wrap hero-inner">
-    <div class="hero-text-col">
-      <div class="hero-eyebrow"><span class="badge-dot"></span><span data-i18n="hero.badge">Available — Suez, Egypt</span></div>
-      <h1 class="hero-title">WordPress <span class="acc">sites that work.</span></h1>
-      <p class="hero-lede" data-i18n="hero.lede">I build, launch and manage <b>WordPress websites</b> for businesses — from blank hosting to a live site with real traffic, and I keep them running.</p>
+<main id="main">
+  <!-- HERO + 3D COVERFLOW STAGE -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-pill"><span class="dot"></span><span data-i18n="hero.status">Available for work · WordPress &amp; Plugins</span></div>
+      <h1 class="hero-title" data-i18n-html="hero.title">WordPress websites &amp; plugins crafted with precision.</h1>
+      <p class="hero-sub" data-i18n="hero.lede">From bare hosting, DNS and Linux servers to custom plugins and live bilingual storefronts — five production sites and seven paying clients delivered.</p>
       <div class="hero-acts">
-        <a class="btn btn-primary" href="#work" data-i18n="hero.cta1">View work</a>
-        <a class="btn btn-ghost" href="mailto:abdelrahman959@gmail.com" data-i18n="hero.cta2">Email me</a>
-        <a class="btn btn-ghost wa-link" href="https://wa.me/201274757241" target="_blank" rel="noopener" data-i18n="hero.cta3">WhatsApp</a>
-        <a class="btn btn-ghost" href="assets/Abdelrahman-Waleed-CV.pdf" download="Abdelrahman-Waleed-CV.pdf" data-i18n="hero.cta4">Download CV</a>
+        <a class="btn btn-acc" href="#work"><span data-i18n="hero.cta1">Explore showcase</span><svg class="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-glass wa-link" href="https://wa.me/201274757241" target="_blank" rel="noopener" data-i18n="hero.cta3">WhatsApp</a>
+        <a class="btn btn-glass" href="assets/Abdelrahman-Waleed-CV.pdf" download="Abdelrahman-Waleed-CV.pdf" data-i18n="hero.cta4">Download CV</a>
       </div>
-      <p class="hero-hire" data-i18n="hero.hire">Open to full-time WordPress / IT ops roles and selected freelance projects. Remote-friendly (GMT+2).</p>
-      <div class="hero-stats">
-        <div class="hero-stat"><b>7</b><span data-i18n="stat.sites">Live client sites</span></div>
-        <div class="hero-stat"><b>PHP</b><span data-i18n="stat.stack">WordPress + WooCommerce</span></div>
-        <div class="hero-stat"><b>24h</b><span data-i18n="stat.support">Response time</span></div>
-      </div>
-    </div>
-    <div class="avatar-col">
-      <div class="avatar-wrap" style="background-image:url('assets/eg-app.jpg');background-size:cover;background-position:center"></div>
-      <div class="avatar-credit" style="margin-top:14px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--sub2);text-align:center">Live project · <a href="https://eg-app.com" target="_blank" rel="noopener" style="color:var(--acc);text-decoration:underline">Eg App</a></div>
-    </div>
-  </div>
-</section>
 
-<!-- WORK -->
-<section class="sec" id="work">
-  <div class="wrap">
-    <p class="sec-kicker" data-i18n="work.kicker">Selected work</p>
-    <h2 class="sec-h" data-i18n="work.h">Websites built for <em>real businesses.</em></h2>
-    <p class="sec-sub" data-i18n="work.sub">Four live examples across e-commerce, marketplace, learning, and product catalogues.</p>
-    <div class="work-grid">
-      <a class="wc" href="https://eg-app.com" target="_blank" rel="noopener">
-        <div class="wc-img"><img src="assets/eg-app.jpg" alt="Eg App" loading="lazy"></div>
-        <div class="wc-body">
-          <p class="wc-kind" data-i18n="w1.kind">Agency & Digital Store</p>
-          <h3 class="wc-name">Eg App</h3>
-          <p class="wc-desc" data-i18n="w1.ds">Agency website and bilingual digital-product store. WooCommerce with digital delivery and Arabic/English support.</p>
-          <div class="wc-tags"><span class="wc-tag">WooCommerce</span><span class="wc-tag">AR / EN</span><span class="wc-tag">Digital Delivery</span></div>
-          <span class="wc-link" data-i18n="work.visit">Visit live site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      <!-- 3D Spatial Coverflow -->
+      <div class="stage-wrap" id="cflowStage">
+        <div class="stage-track" id="cflowTrack">
+          <div class="cflow-card" data-idx="0">
+            <img src="assets/eg-app.jpg" alt="Eg App website" width="1600" height="1000">
+            <div class="cflow-gloss"></div>
+            <div class="cflow-bar">
+              <div class="cflow-info"><div class="cflow-title" data-i18n="cf0.t">Eg App — Agency &amp; Digital Store</div><div class="cflow-sub">eg-app.com · WooCommerce · AR / EN</div></div>
+              <a class="cflow-cta" href="https://eg-app.com" target="_blank" rel="noopener" data-i18n="stage.open">Visit site ↗</a>
+            </div>
+          </div>
+          <div class="cflow-card" data-idx="1">
+            <img src="assets/nagafastore.png" alt="Nagafa Store website" width="1600" height="1000">
+            <div class="cflow-gloss"></div>
+            <div class="cflow-bar">
+              <div class="cflow-info"><div class="cflow-title" data-i18n="cf1.t">Nagafa Store — Service &amp; Content Hub</div><div class="cflow-sub">nagafastore.com · WordPress · Local SEO</div></div>
+              <a class="cflow-cta" href="https://nagafastore.com/" target="_blank" rel="noopener" data-i18n="stage.open">Visit site ↗</a>
+            </div>
+          </div>
+          <div class="cflow-card" data-idx="2">
+            <img src="assets/farha.jpg" alt="Farha website" width="1600" height="1000">
+            <div class="cflow-gloss"></div>
+            <div class="cflow-bar">
+              <div class="cflow-info"><div class="cflow-title" data-i18n="cf2.t">Farha — Wedding Marketplace</div><div class="cflow-sub">farha.wuaze.com · Dokan · Multi-vendor</div></div>
+              <a class="cflow-cta" href="https://farha.wuaze.com" target="_blank" rel="noopener" data-i18n="stage.open">Visit site ↗</a>
+            </div>
+          </div>
+          <div class="cflow-card" data-idx="3">
+            <img src="assets/tamayoz.jpg" alt="Tamayoz website" width="1600" height="1000">
+            <div class="cflow-gloss"></div>
+            <div class="cflow-bar">
+              <div class="cflow-info"><div class="cflow-title" data-i18n="cf3.t">Tamayoz — Learning Platform</div><div class="cflow-sub">tamayoz.wuaze.com · LearnPress · LMS</div></div>
+              <a class="cflow-cta" href="https://tamayoz.wuaze.com" target="_blank" rel="noopener" data-i18n="stage.open">Visit site ↗</a>
+            </div>
+          </div>
+          <div class="cflow-card" data-idx="4">
+            <img src="assets/screen-eg.jpg" alt="Screen EG website" width="1600" height="1000">
+            <div class="cflow-gloss"></div>
+            <div class="cflow-bar">
+              <div class="cflow-info"><div class="cflow-title" data-i18n="cf4.t">Screen EG — Digital Signage Catalogue</div><div class="cflow-sub">screen.eg-app.com · WooCommerce · AR / EN</div></div>
+              <a class="cflow-cta" href="https://screen.eg-app.com" target="_blank" rel="noopener" data-i18n="stage.open">Visit site ↗</a>
+            </div>
+          </div>
         </div>
-      </a>
-      <a class="wc" href="https://farha.wuaze.com" target="_blank" rel="noopener">
-        <div class="wc-img"><img src="assets/farha.jpg" alt="Farha" loading="lazy"></div>
-        <div class="wc-body">
-          <p class="wc-kind" data-i18n="w2.kind">Wedding Marketplace</p>
-          <h3 class="wc-name">Farha</h3>
-          <p class="wc-desc" data-i18n="w2.ds">Multi-vendor platform for wedding venues and service providers. Vendor dashboards, bookings, and location filtering.</p>
-          <div class="wc-tags"><span class="wc-tag">Dokan</span><span class="wc-tag">Multi-vendor</span><span class="wc-tag">Custom Filter</span></div>
-        </div>
-      </a>
-      <a class="wc" href="https://tamayoz.wuaze.com" target="_blank" rel="noopener">
-        <div class="wc-img"><img src="assets/tamayoz.jpg" alt="Tamayoz" loading="lazy"></div>
-        <div class="wc-body">
-          <p class="wc-kind" data-i18n="w3.kind">Learning Platform</p>
-          <h3 class="wc-name">Tamayoz</h3>
-          <p class="wc-desc" data-i18n="w3.ds">Online courses for Gulf curricula — interactive lessons, timed quizzes, student dashboards and progress tracking.</p>
-          <div class="wc-tags"><span class="wc-tag">LearnPress</span><span class="wc-tag">LMS</span><span class="wc-tag">Student Portal</span></div>
-        </div>
-      </a>
-      <a class="wc" href="https://screen.eg-app.com" target="_blank" rel="noopener">
-        <div class="wc-img"><img src="assets/screen-eg.jpg" alt="Screen EG" loading="lazy"></div>
-        <div class="wc-body">
-          <p class="wc-kind" data-i18n="w4.kind">Digital Signage</p>
-          <h3 class="wc-name">Screen EG</h3>
-          <p class="wc-desc" data-i18n="w4.ds">Product catalogue for digital display screens and transparent commercial hardware with bilingual spec sheets.</p>
-          <div class="wc-tags"><span class="wc-tag">WooCommerce</span><span class="wc-tag">Catalog</span><span class="wc-tag">AR / EN</span></div>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
 
-<!-- SERVICES -->
-<section class="sec" id="services">
-  <div class="wrap">
-    <p class="sec-kicker" data-i18n="svc.kicker">What I do</p>
-    <h2 class="sec-h" data-i18n="svc.h">Three ways I can <em>help you.</em></h2>
-    <p class="sec-sub" data-i18n="svc.sub">New site, broken site, or a site you need someone to look after — I cover all three.</p>
-    <div class="svc-grid">
-      <div class="sc">
-        <h3 data-i18n="s1.t">Build & Launch</h3>
-        <p data-i18n="s1.d">Hosting, DNS, WordPress install, theme setup, plugins configured around your business — delivered to a live URL you own.</p>
-        <ul><li data-i18n="s1.f1">Domain, DNS & Cloudflare</li><li data-i18n="s1.f2">WooCommerce & Dokan stores</li><li data-i18n="s1.f3">Arabic / English bilingual</li></ul>
-      </div>
-      <div class="sc">
-        <h3 data-i18n="s2.t">Fix & Rescue</h3>
-        <p data-i18n="s2.d">White screen, 500 error, hacked pages, broken checkout, slow loads. I find the root cause and fix it — not just the symptom.</p>
-        <ul><li data-i18n="s2.f1">Fatal error & debug recovery</li><li data-i18n="s2.f2">Plugin conflict resolution</li><li data-i18n="s2.f3">Malware cleanup & hardening</li></ul>
-      </div>
-      <div class="sc">
-        <h3 data-i18n="s3.t">Manage & Maintain</h3>
-        <p data-i18n="s3.d">Updates, backups, SSL, email routing, migrations. The quiet work that keeps your business online without you thinking about it.</p>
-        <ul><li data-i18n="s3.f1">Automated off-site backups</li><li data-i18n="s3.f2">Zero-downtime migrations</li><li data-i18n="s3.f3">Email (DKIM / SPF / DMARC)</li></ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section class="sec" id="about">
-  <div class="wrap">
-    <p class="sec-kicker" data-i18n="about.kicker">Background</p>
-    <h2 class="sec-h" data-i18n="about.h">Who you'd be <em>working with.</em></h2>
-    <div class="about">
-      <div>
-        <p data-i18n="about.p1">I'm Abdelrahman — a WordPress developer and IT generalist from Suez, Egypt. I work directly with business owners: no middlemen, no vague timelines.</p>
-        <p data-i18n="about.p2">My work covers everything from the server config to the plugin logic. Earlier experience operating critical systems at a major port taught me to stay methodical under pressure — a skill that transfers well to production debugging.</p>
-        <div class="facts">
-          <div class="fact"><p class="fact-label" data-i18n="f.base">Base</p><p class="fact-val" data-i18n="f.basev">Suez, Egypt (GMT+2)</p></div>
-          <div class="fact"><p class="fact-label" data-i18n="f.focus">Focus</p><p class="fact-val" data-i18n="f.focusv">WordPress & IT ops</p></div>
-          <div class="fact"><p class="fact-label" data-i18n="f.edu">Education</p><p class="fact-val" data-i18n="f.eduv">B.Sc. Information Systems</p></div>
-          <div class="fact"><p class="fact-label" data-i18n="f.status">Status</p><p class="fact-val" data-i18n="f.statusv">Open to new roles</p></div>
+        <div class="stage-nav">
+          <button class="stage-arrow" id="cfPrev" type="button" aria-label="Previous project">←</button>
+          <div class="stage-pills" role="tablist" aria-label="Select project">
+            <button class="stage-pill on" type="button" data-slide="0">Eg App</button>
+            <button class="stage-pill" type="button" data-slide="1">Nagafa Store</button>
+            <button class="stage-pill" type="button" data-slide="2">Farha</button>
+            <button class="stage-pill" type="button" data-slide="3">Tamayoz</button>
+            <button class="stage-pill" type="button" data-slide="4">Screen EG</button>
+          </div>
+          <button class="stage-arrow" id="cfNext" type="button" aria-label="Next project">→</button>
         </div>
       </div>
-      <div class="timeline">
-        <div class="ti now"><p class="ti-role" data-i18n="e1.role">WordPress Developer & Site Manager</p><p class="ti-org" data-i18n="e1.org">Freelance · paid client projects</p><p class="ti-desc" data-i18n="e1.desc">Setup to launch, then keeping sites updated, backed up, and fast. Seven paying clients delivered so far.</p></div>
-        <div class="ti"><p class="ti-role" data-i18n="e2.role">IT & Network Support</p><p class="ti-org" data-i18n="e2.org">Small businesses & home networks</p><p class="ti-desc" data-i18n="e2.desc">Routers, Debian servers, DNS, printers — the connectivity work nobody else wants to trace.</p></div>
-        <div class="ti"><p class="ti-role" data-i18n="e3.role">Control Room Operator</p><p class="ti-org" data-i18n="e3.org">DP World — Sokhna Port</p><p class="ti-desc" data-i18n="e3.desc">Monitored CCTV, access control and fire-safety systems in a live international port environment.</p></div>
-      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- TESTIMONIALS -->
-<section class="sec">
-  <div class="wrap">
-    <p class="sec-kicker">Social proof</p>
-    <h2 class="sec-h">What <em>clients say.</em></h2>
-    <div class="test-grid">
-      <div class="tc">
-        <p>"Abdelrahman built our WooCommerce store from scratch. Fast, clean code, and the site loads in under two seconds."</p>
-        <p class="tc-name">Ahmed Mansy</p>
-        <p class="tc-org">Owner, Eg App</p>
+  <!-- WORK: SCROLL-DRIVEN 3D SHOWCASES -->
+  <section class="sec" id="work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker" data-i18n="work.kicker">01 — Selected Work</span>
+        <h2 class="sec-h" data-i18n="work.h">Live websites in production.</h2>
+        <p class="sec-sub" data-i18n="work.sub">Five WordPress builds across digital commerce, local services, multi-vendor marketplaces, e-learning, and hardware catalogues.</p>
       </div>
-      <div class="tc">
-        <p>"Fixed a hacked site and a plugin conflict in one day. Professional and responsive."</p>
-        <p class="tc-name">Sara Adel</p>
-        <p class="tc-org">Farha Marketplace</p>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- CONTACT -->
-<section class="ct" id="contact">
-  <div class="wrap">
-    <span class="badge"><span class="badge-dot"></span><span data-i18n="ct.badge">Available for work</span></span>
-    <h2 data-i18n="ct.h">Let's talk about <em>your site.</em></h2>
-    <p data-i18n="ct.sub">Open to a full-time WordPress / IT ops role and to selected freelance projects. Reach out and tell me what you need.</p>
-    <div class="ct-acts">
-      <a class="btn btn-primary wa-link" href="https://wa.me/201274757241" target="_blank" rel="noopener" data-i18n="ct.wa">Message on WhatsApp</a>
-      <a class="btn btn-ghost" href="mailto:abdelrahman959@gmail.com" data-i18n="ct.email">Send email</a>
-      <a class="btn btn-ghost" href="assets/Abdelrahman-Waleed-CV.pdf" download="Abdelrahman-Waleed-CV.pdf" data-i18n="hero.cta4">Download CV</a>
+      <div class="showcase-list">
+        <article class="showcase reveal">
+          <div class="sc-media-wrap">
+            <a class="sc-media tilt-3d" href="https://eg-app.com" target="_blank" rel="noopener" aria-label="Eg App live site">
+              <img src="assets/eg-app.jpg" alt="Eg App homepage" width="1600" height="1000" loading="lazy">
+              <span class="sc-shine"></span>
+            </a>
+          </div>
+          <div class="sc-body">
+            <span class="sc-num" data-i18n="w1.kind">01 · Agency &amp; Digital Store</span>
+            <h3 class="sc-title">Eg App</h3>
+            <p class="sc-desc" data-i18n="w1.ds">Agency website plus a bilingual digital-product store. WooCommerce catalogue, instant digital delivery, and an Arabic/English storefront.</p>
+            <div class="sc-tags"><span>WooCommerce</span><span>AR / EN</span><span>Digital Delivery</span></div>
+            <a class="sc-link" href="https://eg-app.com" target="_blank" rel="noopener"><span data-i18n="work.visit">Visit eg-app.com</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="showcase flip reveal">
+          <div class="sc-media-wrap">
+            <a class="sc-media tilt-3d" href="https://nagafastore.com/" target="_blank" rel="noopener" aria-label="Nagafa Store live site">
+              <img src="assets/nagafastore.png" alt="Nagafa Store homepage" width="1600" height="1000" loading="lazy">
+              <span class="sc-shine"></span>
+            </a>
+          </div>
+          <div class="sc-body">
+            <span class="sc-num" data-i18n="w2.kind">02 · Service Business &amp; Content Hub</span>
+            <h3 class="sc-title">Nagafa Store</h3>
+            <p class="sc-desc" data-i18n="w2.ds">WordPress site for a chandelier cleaning, installation and maintenance company. Service pages, an Arabic article hub, local SEO, click-to-call and WhatsApp booking.</p>
+            <div class="sc-tags"><span>WordPress</span><span>Arabic RTL</span><span>Local SEO</span></div>
+            <a class="sc-link" href="https://nagafastore.com/" target="_blank" rel="noopener"><span data-i18n="work.visit2">Visit nagafastore.com</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="showcase reveal">
+          <div class="sc-media-wrap">
+            <a class="sc-media tilt-3d" href="https://farha.wuaze.com" target="_blank" rel="noopener" aria-label="Farha live site">
+              <img src="assets/farha.jpg" alt="Farha homepage" width="1600" height="1000" loading="lazy">
+              <span class="sc-shine"></span>
+            </a>
+          </div>
+          <div class="sc-body">
+            <span class="sc-num" data-i18n="w3.kind">03 · Wedding Marketplace</span>
+            <h3 class="sc-title">Farha</h3>
+            <p class="sc-desc" data-i18n="w3.ds">Multi-vendor platform for wedding venues and service providers. Vendor dashboards, bookings and location filtering.</p>
+            <div class="sc-tags"><span>Dokan</span><span>Multi-vendor</span><span>Custom Filter</span></div>
+            <a class="sc-link" href="https://farha.wuaze.com" target="_blank" rel="noopener"><span data-i18n="work.visit3">Visit farha.wuaze.com</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="showcase flip reveal">
+          <div class="sc-media-wrap">
+            <a class="sc-media tilt-3d" href="https://tamayoz.wuaze.com" target="_blank" rel="noopener" aria-label="Tamayoz live site">
+              <img src="assets/tamayoz.jpg" alt="Tamayoz homepage" width="1600" height="1000" loading="lazy">
+              <span class="sc-shine"></span>
+            </a>
+          </div>
+          <div class="sc-body">
+            <span class="sc-num" data-i18n="w4.kind">04 · Learning Platform</span>
+            <h3 class="sc-title">Tamayoz</h3>
+            <p class="sc-desc" data-i18n="w4.ds">Online courses for Gulf curricula — interactive lessons, timed quizzes, student dashboards and progress tracking.</p>
+            <div class="sc-tags"><span>LearnPress</span><span>LMS</span><span>Student Portal</span></div>
+            <a class="sc-link" href="https://tamayoz.wuaze.com" target="_blank" rel="noopener"><span data-i18n="work.visit4">Visit tamayoz.wuaze.com</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="showcase reveal">
+          <div class="sc-media-wrap">
+            <a class="sc-media tilt-3d" href="https://screen.eg-app.com" target="_blank" rel="noopener" aria-label="Screen EG live site">
+              <img src="assets/screen-eg.jpg" alt="Screen EG homepage" width="1600" height="1000" loading="lazy">
+              <span class="sc-shine"></span>
+            </a>
+          </div>
+          <div class="sc-body">
+            <span class="sc-num" data-i18n="w5.kind">05 · Digital Signage</span>
+            <h3 class="sc-title">Screen EG</h3>
+            <p class="sc-desc" data-i18n="w5.ds">Product catalogue for digital display screens and transparent commercial hardware with bilingual spec sheets.</p>
+            <div class="sc-tags"><span>WooCommerce</span><span>Catalog</span><span>AR / EN</span></div>
+            <a class="sc-link" href="https://screen.eg-app.com" target="_blank" rel="noopener"><span data-i18n="work.visit5">Visit screen.eg-app.com</span><span>↗</span></a>
+          </div>
+        </article>
+      </div>
     </div>
-    <div class="ct-links"><a href="mailto:abdelrahman959@gmail.com">abdelrahman959@gmail.com</a><a href="tel:+201274757241">+20 127 475 7241</a><span>Suez, Egypt</span></div>
-  </div>
-</section>
+  </section>
+
+  <!-- CAPABILITIES -->
+  <section class="sec" id="capabilities">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker" data-i18n="svc.kicker">02 — Capabilities</span>
+        <h2 class="sec-h" data-i18n="svc.h">Everything from server to plugin.</h2>
+        <p class="sec-sub" data-i18n="svc.sub">Explore how I build, extend, rescue, and maintain production WordPress platforms.</p>
+      </div>
+
+      <div class="cap-stage reveal">
+        <div class="cap-stage-copy">
+          <span class="cap-badge" id="capBadge">01 · BUILD &amp; LAUNCH</span>
+          <h3 id="capTitle">End-to-End Architecture</h3>
+          <p id="capDesc">Hosting, DNS, Cloudflare, WordPress setup, theme architecture, and WooCommerce or Dokan configured around your business — shipped to a live domain you own.</p>
+          <ul class="cap-points" id="capPoints">
+            <li>Domain, DNS &amp; Cloudflare SSL</li>
+            <li>WooCommerce &amp; Dokan stores</li>
+            <li>Native Arabic RTL &amp; English</li>
+          </ul>
+        </div>
+        <div class="cap-terminal">
+          <div class="cap-term-head"><span id="capTermFile">stack-config.sh</span><span class="cap-term-status" id="capTermStatus">READY</span></div>
+          <pre class="cap-term-code" id="capTermCode"></pre>
+        </div>
+      </div>
+
+      <div class="pillars reveal">
+        <button class="tilt-card tilt-3d on" type="button" data-cap="0">
+          <span class="tilt-num">01</span>
+          <h4 data-i18n="s1.t">Build &amp; Launch</h4>
+          <p data-i18n="s1.s">Full setup from blank hosting to a live bilingual site.</p>
+        </button>
+        <button class="tilt-card tilt-3d" type="button" data-cap="1">
+          <span class="tilt-num">02</span>
+          <h4 data-i18n="s4.t">Custom Plugins</h4>
+          <p data-i18n="s4.s">PHP plugins, WooCommerce hooks, and ACF schemas.</p>
+        </button>
+        <button class="tilt-card tilt-3d" type="button" data-cap="2">
+          <span class="tilt-num">03</span>
+          <h4 data-i18n="s2.t">Fix &amp; Rescue</h4>
+          <p data-i18n="s2.s">HTTP 500 errors, plugin conflicts, and malware cleanup.</p>
+        </button>
+        <button class="tilt-card tilt-3d" type="button" data-cap="3">
+          <span class="tilt-num">04</span>
+          <h4 data-i18n="s3.t">Manage &amp; Care</h4>
+          <p data-i18n="s3.s">Off-site backups, zero-downtime migrations, and email DNS.</p>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="sec" id="process">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker" data-i18n="process.kicker">03 — Process</span>
+        <h2 class="sec-h" data-i18n="process.h">Four clear steps to launch.</h2>
+      </div>
+      <div class="proc-rail reveal">
+        <article class="proc-step">
+          <div class="proc-n">01</div>
+          <h3 data-i18n="p1.t">Scope</h3>
+          <p data-i18n="p1.d">We agree on what the site or plugin must do, who it serves, and a clear definition of done.</p>
+        </article>
+        <article class="proc-step">
+          <div class="proc-n">02</div>
+          <h3 data-i18n="p2.t">Build</h3>
+          <p data-i18n="p2.d">WordPress configured on staging, custom theme or plugin code written, and Arabic RTL verified.</p>
+        </article>
+        <article class="proc-step">
+          <div class="proc-n">03</div>
+          <h3 data-i18n="p3.t">Launch</h3>
+          <p data-i18n="p3.d">DNS cutover, SSL, authenticated email records, speed checks, and desktop/mobile QA.</p>
+        </article>
+        <article class="proc-step">
+          <div class="proc-n">04</div>
+          <h3 data-i18n="p4.t">Care</h3>
+          <p data-i18n="p4.d">Scheduled backups, updates, and rapid fixes after launch so the site stays dependable.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="sec" id="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker" data-i18n="about.kicker">04 — Background</span>
+        <h2 class="sec-h" data-i18n="about.h">Who you'd be working with.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="glass-panel reveal">
+          <p class="about-p" data-i18n="about.p1">I'm Abdelrahman — a WordPress &amp; plugin developer and IT generalist from Suez, Egypt. I work directly with business owners: no middlemen, no vague timelines.</p>
+          <p class="about-p" data-i18n="about.p2">I work across the full life of a site: Debian servers, DNS/DHCP, Samba and AdGuard Home in my own lab, plus custom PHP plugin logic. Operating critical systems at a major international port taught me to stay methodical under pressure.</p>
+          <div class="facts">
+            <div class="fact"><span data-i18n="f.base">Base</span><b data-i18n="f.basev">Suez, Egypt (GMT+2)</b></div>
+            <div class="fact"><span data-i18n="f.focus">Focus</span><b data-i18n="f.focusv">WordPress, Plugins &amp; IT</b></div>
+            <div class="fact"><span data-i18n="f.lang">Languages</span><b data-i18n="f.langv">Arabic · English (B2)</b></div>
+            <div class="fact"><span data-i18n="f.status">Status</span><b data-i18n="f.statusv">Open to new roles</b></div>
+          </div>
+          <div class="stack-pills">
+            <span>WordPress</span><span>Custom Plugins</span><span>PHP</span><span>JavaScript</span><span>WooCommerce</span><span>ACF</span><span>Gutenberg</span><span>Dokan</span><span>LearnPress</span><span>Linux (Debian)</span><span>Windows</span><span>TCP/IP</span><span>DNS</span><span>DHCP</span><span>Router Config</span><span>Samba</span><span>AdGuard Home</span><span>Local AI (LLMs)</span><span>Cloudflare</span>
+          </div>
+        </div>
+
+        <div class="exp-stack reveal">
+          <article class="exp-card now">
+            <div class="exp-top"><h3 data-i18n="e1.role">WordPress Developer &amp; Site Manager</h3><span class="exp-badge" data-i18n="e1.now">Current</span></div>
+            <p class="exp-org" data-i18n="e1.org">Freelance · paid client projects</p>
+            <p class="exp-desc" data-i18n="e1.desc">Setup to launch, custom plugins and hooks, then keeping sites updated, backed up, and fast. Seven paying clients delivered so far.</p>
+          </article>
+          <article class="exp-card">
+            <div class="exp-top"><h3 data-i18n="e2.role">IT &amp; Network Support</h3></div>
+            <p class="exp-org" data-i18n="e2.org">Small businesses &amp; home networks</p>
+            <p class="exp-desc" data-i18n="e2.desc">Routers, LAN topology, TCP/IP, DNS and DHCP troubleshooting, plus PC hardware and OS fixes.</p>
+          </article>
+          <article class="exp-card">
+            <div class="exp-top"><h3 data-i18n="e4.role">Systems &amp; Local AI Lab</h3></div>
+            <p class="exp-org" data-i18n="e4.org">Personal lab · Debian · Samba · AdGuard Home</p>
+            <p class="exp-desc" data-i18n="e4.desc">Self-hosted Debian server with Samba file sharing, network-wide DNS filtering via AdGuard Home, and local LLM deployment for offline inference experiments.</p>
+          </article>
+          <article class="exp-card">
+            <div class="exp-top"><h3 data-i18n="e3.role">Control Room Operator</h3></div>
+            <p class="exp-org" data-i18n="e3.org">DP World — Sokhna Port</p>
+            <p class="exp-desc" data-i18n="e3.desc">Monitored CCTV, access control and fire-safety systems in a live international port environment.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-sec" id="contact">
+    <div class="wrap">
+      <div class="contact-panel reveal">
+        <div class="hero-pill"><span class="dot"></span><span data-i18n="ct.badge">Available for work</span></div>
+        <h2 class="contact-h" data-i18n="ct.h">Let's talk about your next site.</h2>
+        <p class="contact-sub" data-i18n="ct.sub">Open to a full-time WordPress / IT ops role and to selected freelance projects. Reach out directly and tell me what you need.</p>
+        <div class="contact-acts">
+          <a class="btn btn-acc wa-link" href="https://wa.me/201274757241" target="_blank" rel="noopener" data-i18n="ct.wa">Message on WhatsApp</a>
+          <a class="btn btn-glass" href="mailto:abdelrahman959@gmail.com" data-i18n="ct.email">Send email</a>
+          <a class="btn btn-glass" href="assets/Abdelrahman-Waleed-CV.pdf" download="Abdelrahman-Waleed-CV.pdf" data-i18n="ct.cv">Download CV</a>
+        </div>
+        <div class="copy-row">
+          <button class="copy-pill" type="button" data-copy="abdelrahman959@gmail.com"><span class="copy-txt">abdelrahman959@gmail.com</span></button>
+          <button class="copy-pill" type="button" data-copy="+201274757241" dir="ltr"><span class="copy-txt">+20 127 475 7241</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer class="ft">© 2026 — Abdelrahman Waleed · WordPress Developer & IT Operations</footer>
+<footer class="ft">
+  <div class="wrap ft-in">
+    <span>© <span id="year">2026</span> Abdelrahman Waleed · <span data-i18n="ct.loc">Suez, Egypt</span></span>
+    <div class="ft-links">
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#capabilities" data-i18n="nav.services">Capabilities</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a class="wa-link" href="https://wa.me/201274757241" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="#top" data-i18n="ft.top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
 
 <script>
-(function(){
-'use strict';
-
-var root=document.documentElement;
-
-/* Theme */
-function applyTheme(th){
-  root.setAttribute('data-theme',th);
-  var ic=document.getElementById('themeIcon');
-  if(ic)ic.innerHTML=th==='light'?'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.7 17.7l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>':'<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
-  var m=document.querySelector('meta[name="theme-color"]');
-  if(m)m.setAttribute('content',th==='light'?'#ffffff':'#0b0f19');
-  try{localStorage.setItem('aw_theme_v2',th)}catch(e){}
-}
-var savedTheme='light';try{savedTheme=localStorage.getItem('aw_theme_v2')||'light'}catch(e){}
-applyTheme(savedTheme);
-document.getElementById('themeBtn').addEventListener('click',function(){applyTheme(root.getAttribute('data-theme')==='dark'?'light':'dark')});
-
-/* Language */
-var D={
- en:{
-  'mark.sub':'WordPress · IT Ops','nav.work':'Work','nav.svc':'Services','nav.about':'About','nav.contact':'Contact','nav.cta':"Let's talk",
-  'hero.badge':'Available — Suez, Egypt','hero.lede':'I build, launch and manage <b>WordPress websites</b> for businesses — from blank hosting to a live site with real traffic, and I keep them running.',
-  'hero.cta1':'View work','hero.cta2':'Email me','hero.cta3':'WhatsApp','hero.cta4':'Download CV','hero.hire':'Open to full-time WordPress / IT ops roles and selected freelance projects. Remote-friendly (GMT+2).',
-  'stat.sites':'Live client sites','stat.stack':'WordPress + WooCommerce','stat.support':'Response time',
-  'work.kicker':'Selected work','work.h':'Websites built for <em>real businesses.</em>','work.sub':'Four live examples across e-commerce, marketplace, learning, and product catalogues.','work.visit':'Visit live site',
-  'w1.kind':'Agency & Digital Store','w1.ds':'Agency website and bilingual digital-product store. WooCommerce with digital delivery and Arabic/English support.',
-  'w2.kind':'Wedding Marketplace','w2.ds':'Multi-vendor platform for wedding venues and service providers. Vendor dashboards, bookings, and location filtering.',
-  'w3.kind':'Learning Platform','w3.ds':'Online courses for Gulf curricula — interactive lessons, timed quizzes, student dashboards and progress tracking.',
-  'w4.kind':'Digital Signage','w4.ds':'Product catalogue for digital display screens and transparent commercial hardware with bilingual spec sheets.',
-  'svc.kicker':'What I do','svc.h':'Three ways I can <em>help you.</em>','svc.sub':'New site, broken site, or a site you need someone to look after — I cover all three.',
-  's1.t':'Build & Launch','s1.d':'Hosting, DNS, WordPress install, theme setup, plugins configured around your business — delivered to a live URL you own.','s1.f1':'Domain, DNS & Cloudflare','s1.f2':'WooCommerce & Dokan stores','s1.f3':'Arabic / English bilingual',
-  's2.t':'Fix & Rescue','s2.d':'White screen, 500 error, hacked pages, broken checkout, slow loads. I find the root cause and fix it — not just the symptom.','s2.f1':'Fatal error & debug recovery','s2.f2':'Plugin conflict resolution','s2.f3':'Malware cleanup & hardening',
-  's3.t':'Manage & Maintain','s3.d':'Updates, backups, SSL, email routing, migrations. The quiet work that keeps your business online without you thinking about it.','s3.f1':'Automated off-site backups','s3.f2':'Zero-downtime migrations','s3.f3':'Email (DKIM / SPF / DMARC)',
-  'about.kicker':'Background','about.h':'Who you\'d be <em>working with.</em>','about.p1':"I'm Abdelrahman — a WordPress developer and IT generalist from Suez, Egypt. I work directly with business owners: no middlemen, no vague timelines.",'about.p2':"My work covers everything from the server config to the plugin logic. Earlier experience operating critical systems at a major port taught me to stay methodical under pressure — a skill that transfers well to production debugging.",
-  'f.base':'Base','f.basev':'Suez, Egypt (GMT+2)','f.focus':'Focus','f.focusv':'WordPress & IT ops','f.edu':'Education','f.eduv':'B.Sc. Information Systems','f.status':'Status','f.statusv':'Open to new roles',
-  'e1.role':'WordPress Developer & Site Manager','e1.chip':'Now','e1.org':'Freelance · paid client projects','e1.desc':'Setup to launch, then keeping sites updated, backed up, and fast. Seven paying clients delivered so far.',
-  'e2.role':'IT & Network Support','e2.chip':'Independent','e2.org':'Small businesses & home networks','e2.desc':'Routers, Debian servers, DNS, printers — the connectivity work nobody else wants to trace.',
-  'e3.role':'Control Room Operator','e3.chip':'Past','e3.org':'DP World — Sokhna Port','e3.desc':'Monitored CCTV, access control and fire-safety systems in a live international port environment.',
-  'ct.badge':'Available for work','ct.h':'Let\'s talk about <em>your site.</em>','ct.sub':'Open to a full-time WordPress / IT ops role and to selected freelance projects. Reach out and tell me what you need.','ct.wa':'Message on WhatsApp','ct.email':'Send email','ct.loc':'Suez, Egypt',
-  'ft.copy':'© 2026 — WordPress Developer & IT Operations'
- },
- ar:{
-  'mark.sub':'ووردبريس · تشغيل أنظمة','nav.work':'الأعمال','nav.svc':'الخدمات','nav.about':'نبذة','nav.contact':'تواصل','nav.cta':'تحدث معي',
-  'hero.badge':'متاح للعمل — السويس، مصر','hero.lede':'أبني وأطلق وأدير <b>مواقع ووردبريس</b> للشركات — من الاستضافة الفارغة لموقع حيّ بزوار حقيقيين، وأبقيها تعمل.',
-  'hero.hire':'أبحث عن وظيفة WordPress / IT ops بدوام كامل أو مشاريع فريلانس مختارة. متاح للعمل عن بُعد (GMT+2).',
-  'stat.sites':'مواقع عملاء حية','stat.stack':'WordPress + WooCommerce','stat.support':'وقت الاستجابة',
-  'work.kicker':'نماذج من الأعمال','work.h':'مواقع بُنيت <em>لأعمال حقيقية.</em>','work.sub':'أربعة أمثلة حية: متجر رقمي، سوق خدمات، منصة تعليمية، وكتالوج منتجات.','work.visit':'زيارة الموقع',
-  'w1.kind':'وكالة ومتجر رقمي','w1.ds':'موقع وكالة ومتجر منتجات رقمية ثنائي اللغة. WooCommerce مع تسليم رقمي فوري.',
-  'w2.kind':'سوق خدمات أفراح','w2.ds':'منصة متعددة البائعين لقاعات الأفراح ومقدمي الخدمات. لوحات تحكم للبائعين وفلتر الموقع.',
-  'w3.kind':'منصة تعليمية','w3.ds':'دورات للمناهج الخليجية — دروس تفاعلية، اختبارات موقوتة، لوحات تقدم للطلاب.',
-  'w4.kind':'شاشات رقمية','w4.ds':'كتالوج منتجات للشاشات الرقمية والتجارية مع مواصفات تقنية ثنائية اللغة.',
-  'svc.kicker':'الخدمات','svc.h':'ثلاث طرق يمكنني <em>مساعدتك بها.</em>','svc.sub':'موقع جديد، موقع معطل، أو موقع تحتاج شخصاً يتابعه — أغطي الثلاثة.',
-  's1.t':'بناء وإطلاق','s1.d':'استضافة وDNS وتثبيت ووردبريس وإعداد القالب والإضافات حسب احتياج عملك — يُسلَّم على URL حيّ تملكه.','s1.f1':'الدومين وDNS وCloudflare','s1.f2':'متاجر WooCommerce وDokan','s1.f3':'ثنائية اللغة عربي/إنجليزي',
-  's2.t':'إصلاح وإنقاذ','s2.d':'شاشة بيضاء، خطأ 500، صفحات مخترقة، دفع معطل، تحميل بطيء. أعثر على السبب الجذري وأصلحه — لا مجرد العرض.','s2.f1':'استرداد الأخطاء الحرجة','s2.f2':'حل تعارض الإضافات','s2.f3':'تنظيف الاختراق وتأمين الموقع',
-  's3.t':'إدارة وصيانة','s3.d':'تحديثات ونسخ احتياطي وSSL وبريد إلكتروني ونقل. العمل الصامت الذي يبقي نشاطك التجاري أونلاين.','s3.f1':'نسخ احتياطي تلقائي خارجي','s3.f2':'نقل بدون توقف','s3.f3':'بريد إلكتروني (DKIM / SPF / DMARC)',
-  'about.kicker':'نبذة','about.h':'من ستعمل <em>معه.</em>','about.p1':'أنا عبدالرحمن — مطوّر ووردبريس ومتخصص IT من السويس، مصر. أعمل مباشرة مع أصحاب الأعمال: بلا وسطاء، بلا جداول زمنية مبهمة.','about.p2':'عملي يغطي كل شيء من إعدادات السيرفر لمنطق الإضافات. تجربة سابقة في تشغيل أنظمة حرجة بميناء دولي علمتني أبقى منهجياً تحت الضغط — مهارة تنتقل بشكل مثالي لتشخيص أعطال الإنتاج.',
-  'f.base':'المقر','f.basev':'السويس، مصر (GMT+2)','f.focus':'التخصص','f.focusv':'ووردبريس وتشغيل الأنظمة','f.edu':'التعليم','f.eduv':'بكالوريوس نظم معلومات','f.status':'الحالة','f.statusv':'متاح لفرصة جديدة',
-  'e1.role':'مطوّر ومدير مواقع ووردبريس','e1.chip':'حالياً','e1.org':'عمل حر · مشاريع مدفوعة','e1.desc':'من الإعداد للإطلاق، ثم إبقاء المواقع محدّثة ومنسوخة وسريعة. سبعة عملاء مكتملون حتى الآن.',
-  'e2.role':'دعم IT وشبكات','e2.chip':'مستقل','e2.org':'شركات صغيرة وشبكات منزلية','e2.desc':'راوترات، سيرفرات Debian، DNS، طابعات — أعمال الاتصال التي لا يريد أحد تتبعها.',
-  'e3.role':'مشغّل غرفة تحكم','e3.chip':'سابق','e3.org':'موانئ دبي — ميناء السخنة','e3.desc':'مراقبة كاميرات المراقبة وأنظمة التحكم بالدخول والسلامة في بيئة ميناء دولي حيّ.',
-  'ct.badge':'متاح للعمل','ct.h':'لنتحدث عن <em>موقعك.</em>','ct.sub':'متاح لدور بدوام كامل في ووردبريس أو تشغيل الأنظمة، وكذلك لمشاريع مختارة. تواصل وأخبرني بما تحتاجه.','ct.wa':'رسالة واتساب','ct.email':'إرسال إيميل','ct.loc':'السويس، مصر',
-  'ft.copy':'© 2026 — مطوّر ووردبريس وتشغيل أنظمة'
-}
+var I18N = {
+  en: {
+    'meta.title': 'Abdelrahman Waleed — WordPress & Plugin Developer',
+    'nav.work': 'Work', 'nav.services': 'Capabilities', 'nav.process': 'Process', 'nav.about': 'About', 'nav.contact': 'Contact', 'nav.talk': "Let's talk",
+    'hero.status': 'Available for work · WordPress & Plugins',
+    'hero.statusSub': 'Suez, Egypt · GMT+2',
+    'hero.title': 'WordPress websites &amp; plugins crafted with precision.',
+    'hero.lede': 'From bare hosting, DNS and Linux servers to custom plugins and live bilingual storefronts — five production sites and seven paying clients delivered.',
+    'hero.cta1': 'Explore showcase', 'hero.cta3': 'WhatsApp', 'hero.cta4': 'Download CV',
+    'stage.open': 'Visit site ↗',
+    'cf0.t': 'Eg App — Agency & Digital Store',
+    'cf1.t': 'Nagafa Store — Service & Content Hub',
+    'cf2.t': 'Farha — Wedding Marketplace',
+    'cf3.t': 'Tamayoz — Learning Platform',
+    'cf4.t': 'Screen EG — Digital Signage Catalogue',
+    'work.kicker': '01 — Selected Work',
+    'work.h': 'Live websites in production.',
+    'work.sub': 'Five WordPress builds across digital commerce, local services, multi-vendor marketplaces, e-learning, and hardware catalogues.',
+    'w1.kind': '01 · Agency & Digital Store',
+    'w1.ds': 'Agency website plus a bilingual digital-product store. WooCommerce catalogue, instant digital delivery, and an Arabic/English storefront.',
+    'w2.kind': '02 · Service Business & Content Hub',
+    'w2.ds': 'WordPress site for a chandelier cleaning, installation and maintenance company. Service pages, an Arabic article hub, local SEO, click-to-call and WhatsApp booking.',
+    'w3.kind': '03 · Wedding Marketplace',
+    'w3.ds': 'Multi-vendor platform for wedding venues and service providers. Vendor dashboards, bookings and location filtering.',
+    'w4.kind': '04 · Learning Platform',
+    'w4.ds': 'Online courses for Gulf curricula — interactive lessons, timed quizzes, student dashboards and progress tracking.',
+    'w5.kind': '05 · Digital Signage',
+    'w5.ds': 'Product catalogue for digital display screens and transparent commercial hardware with bilingual spec sheets.',
+    'work.visit': 'Visit eg-app.com', 'work.visit2': 'Visit nagafastore.com', 'work.visit3': 'Visit farha.wuaze.com', 'work.visit4': 'Visit tamayoz.wuaze.com', 'work.visit5': 'Visit screen.eg-app.com',
+    'svc.kicker': '02 — Capabilities',
+    'svc.h': 'Everything from server to plugin.',
+    'svc.sub': 'Explore how I build, extend, rescue, and maintain production WordPress platforms.',
+    's1.t': 'Build & Launch', 's1.s': 'Full setup from blank hosting to a live bilingual site.',
+    's4.t': 'Custom Plugins', 's4.s': 'PHP plugins, WooCommerce hooks, and ACF schemas.',
+    's2.t': 'Fix & Rescue', 's2.s': 'HTTP 500 errors, plugin conflicts, and malware cleanup.',
+    's3.t': 'Manage & Care', 's3.s': 'Off-site backups, zero-downtime migrations, and email DNS.',
+    'process.kicker': '03 — Process', 'process.h': 'Four clear steps to launch.',
+    'p1.t': 'Scope', 'p1.d': 'We agree on what the site or plugin must do, who it serves, and a clear definition of done.',
+    'p2.t': 'Build', 'p2.d': 'WordPress configured on staging, custom theme or plugin code written, and Arabic RTL verified.',
+    'p3.t': 'Launch', 'p3.d': 'DNS cutover, SSL, authenticated email records, speed checks, and desktop/mobile QA.',
+    'p4.t': 'Care', 'p4.d': 'Scheduled backups, updates, and rapid fixes after launch so the site stays dependable.',
+    'about.kicker': '04 — Background', 'about.h': "Who you'd be working with.",
+    'about.p1': "I'm Abdelrahman — a WordPress & plugin developer and IT generalist from Suez, Egypt. I work directly with business owners: no middlemen, no vague timelines.",
+    'about.p2': 'I work across the full life of a site: Debian servers, DNS/DHCP, Samba and AdGuard Home in my own lab, plus custom PHP plugin logic. Operating critical systems at a major international port taught me to stay methodical under pressure.',
+    'f.base': 'Base', 'f.basev': 'Suez, Egypt (GMT+2)',
+    'f.focus': 'Focus', 'f.focusv': 'WordPress, Plugins & IT',
+    'f.lang': 'Languages', 'f.langv': 'Arabic · English (B2)',
+    'f.status': 'Status', 'f.statusv': 'Open to new roles',
+    'e1.role': 'WordPress Developer & Site Manager', 'e1.now': 'Current', 'e1.org': 'Freelance · paid client projects',
+    'e1.desc': 'Setup to launch, custom plugins and hooks, then keeping sites updated, backed up, and fast. Seven paying clients delivered so far.',
+    'e2.role': 'IT & Network Support', 'e2.org': 'Small businesses & home networks',
+    'e2.desc': 'Routers, LAN topology, TCP/IP, DNS and DHCP troubleshooting, plus PC hardware and OS fixes.',
+    'e4.role': 'Systems & Local AI Lab', 'e4.org': 'Personal lab · Debian · Samba · AdGuard Home',
+    'e4.desc': 'Self-hosted Debian server with Samba file sharing, network-wide DNS filtering via AdGuard Home, and local LLM deployment for offline inference experiments.',
+    'e3.role': 'Control Room Operator', 'e3.org': 'DP World — Sokhna Port',
+    'e3.desc': 'Monitored CCTV, access control and fire-safety systems in a live international port environment.',
+    'ct.badge': 'Available for work',
+    'ct.h': "Let's talk about your next site.",
+    'ct.sub': 'Open to a full-time WordPress / IT ops role and to selected freelance projects. Reach out directly and tell me what you need.',
+    'ct.wa': 'Message on WhatsApp', 'ct.email': 'Send email', 'ct.cv': 'Download CV', 'ct.loc': 'Suez, Egypt',
+    'ft.top': 'Back to top ↑'
+  },
+  ar: {
+    'meta.title': 'عبدالرحمن وليد — مطوّر مواقع وإضافات ووردبريس',
+    'nav.work': 'الأعمال', 'nav.services': 'القدرات', 'nav.process': 'طريقة العمل', 'nav.about': 'نبذة', 'nav.contact': 'تواصل', 'nav.talk': 'لنتحدث',
+    'hero.status': 'متاح للعمل · مواقع وإضافات ووردبريس',
+    'hero.statusSub': 'السويس، مصر · GMT+2',
+    'hero.title': 'مواقع وإضافات ووردبريس مصممة بدقة استوديو.',
+    'hero.lede': 'من الاستضافة وDNS وسيرفرات Linux حتى الإضافات المخصصة والمتاجر ثنائية اللغة — خمسة مواقع حيّة وسبعة عملاء مدفوعون.',
+    'hero.cta1': 'استكشف الأعمال', 'hero.cta3': 'واتساب', 'hero.cta4': 'تحميل السيرة الذاتية',
+    'stage.open': 'زيارة الموقع ↗',
+    'cf0.t': 'Eg App — وكالة ومتجر رقمي',
+    'cf1.t': 'Nagafa Store — خدمات ومحتوى عربي',
+    'cf2.t': 'فرحة — سوق خدمات الأفراح',
+    'cf3.t': 'تميّز — منصة تعليمية',
+    'cf4.t': 'Screen EG — كتالوج شاشات رقمية',
+    'work.kicker': '٠١ — أعمال مختارة',
+    'work.h': 'مواقع حيّة في الإنتاج الفعلي.',
+    'work.sub': 'خمسة مشاريع ووردبريس: تجارة رقمية، خدمات محلية، أسواق متعددة البائعين، تعليم إلكتروني، وكتالوج أجهزة.',
+    'w1.kind': '٠١ · وكالة ومتجر رقمي',
+    'w1.ds': 'موقع وكالة ومتجر منتجات رقمية ثنائي اللغة. كتالوج WooCommerce وتسليم رقمي فوري وواجهة عربية/إنجليزية.',
+    'w2.kind': '٠٢ · أعمال خدمات ومحتوى',
+    'w2.ds': 'موقع ووردبريس لشركة تنظيف وتركيب وصيانة نجف. صفحات خدمات ومركز مقالات عربي وتحسين محركات بحث محلي واتصال مباشر وحجز عبر واتساب.',
+    'w3.kind': '٠٣ · سوق خدمات أفراح',
+    'w3.ds': 'منصة متعددة البائعين لقاعات الأفراح ومقدمي الخدمات. لوحات تحكم للبائعين وحجوزات وفلترة حسب الموقع.',
+    'w4.kind': '٠٤ · منصة تعليمية',
+    'w4.ds': 'دورات للمناهج الخليجية — دروس تفاعلية واختبارات موقوتة ولوحات تقدم للطلاب.',
+    'w5.kind': '٠٥ · شاشات رقمية',
+    'w5.ds': 'كتالوج منتجات لشاشات العرض الرقمية والأجهزة التجارية الشفافة مع مواصفات تقنية ثنائية اللغة.',
+    'work.visit': 'زيارة eg-app.com', 'work.visit2': 'زيارة nagafastore.com', 'work.visit3': 'زيارة farha.wuaze.com', 'work.visit4': 'زيارة tamayoz.wuaze.com', 'work.visit5': 'زيارة screen.eg-app.com',
+    'svc.kicker': '٠٢ — القدرات',
+    'svc.h': 'كل شيء من السيرفر حتى الإضافة.',
+    'svc.sub': 'استكشف كيف أبني وأوسّع وأنقذ وأدير منصات ووردبريس في الإنتاج.',
+    's1.t': 'بناء وإطلاق', 's1.s': 'إعداد كامل من استضافة فارغة لموقع ثنائي اللغة حيّ.',
+    's4.t': 'إضافات مخصصة', 's4.s': 'إضافات PHP وتعديلات WooCommerce وهياكل ACF.',
+    's2.t': 'إصلاح وإنقاذ', 's2.s': 'أخطاء 500 وتعارض الإضافات وتنظيف الاختراقات.',
+    's3.t': 'إدارة وصيانة', 's3.s': 'نسخ احتياطي خارجي ونقل بدون توقف وبريد موثق.',
+    'process.kicker': '٠٣ — طريقة العمل', 'process.h': 'أربع خطوات واضحة للإطلاق.',
+    'p1.t': 'تحديد النطاق', 'p1.d': 'نتفق على ما يجب أن يقدمه الموقع أو الإضافة، ولمن يخدم، ومعيار التسليم الواضح.',
+    'p2.t': 'البناء', 'p2.d': 'ضبط ووردبريس على بيئة تجريبية، كتابة القالب أو الإضافة المخصصة، وتدقيق RTL.',
+    'p3.t': 'الإطلاق', 'p3.d': 'ربط DNS وSSL وسجلات البريد الموثقة وفحص السرعة والمراجعة على كل الشاشات.',
+    'p4.t': 'المتابعة', 'p4.d': 'نسخ احتياطي مجدول وتحديثات وإصلاحات سريعة بعد الإطلاق ليبقى الموقع مستقرًا.',
+    'about.kicker': '٠٤ — الخلفية', 'about.h': 'من ستعمل معه.',
+    'about.p1': 'أنا عبدالرحمن — مطوّر مواقع وإضافات ووردبريس ومتخصص IT من السويس، مصر. أعمل مباشرة مع أصحاب الأعمال: بلا وسطاء، بلا مواعيد مبهمة.',
+    'about.p2': 'أعمل عبر دورة حياة الموقع كاملة: سيرفرات Debian وDNS/DHCP وSamba وAdGuard Home في مختبر خاص، إلى جانب تطوير إضافات PHP مخصصة. تشغيل أنظمة حرجة بميناء دولي علمني البقاء منهجيًا تحت الضغط.',
+    'f.base': 'المقر', 'f.basev': 'السويس، مصر (GMT+2)',
+    'f.focus': 'التخصص', 'f.focusv': 'ووردبريس، الإضافات وIT',
+    'f.lang': 'اللغات', 'f.langv': 'العربية · الإنجليزية (B2)',
+    'f.status': 'الحالة', 'f.statusv': 'متاح لفرصة جديدة',
+    'e1.role': 'مطوّر ومدير مواقع ووردبريس', 'e1.now': 'حاليًا', 'e1.org': 'عمل حر · مشاريع مدفوعة',
+    'e1.desc': 'من الإعداد للإطلاق وتطوير الإضافات المخصصة، ثم إبقاء المواقع محدّثة ومنسوخة وسريعة. سبعة عملاء مكتملون حتى الآن.',
+    'e2.role': 'دعم IT وشبكات', 'e2.org': 'شركات صغيرة وشبكات منزلية',
+    'e2.desc': 'راوترات وتخطيط شبكات LAN واستكشاف أعطال TCP/IP وDNS وDHCP، مع صيانة أجهزة الكمبيوتر وأنظمة التشغيل.',
+    'e4.role': 'مختبر الأنظمة والذكاء الاصطناعي المحلي', 'e4.org': 'مختبر شخصي · Debian · Samba · AdGuard Home',
+    'e4.desc': 'سيرفر Debian مستضاف ذاتيًا مع مشاركة ملفات Samba وفلترة DNS على مستوى الشبكة عبر AdGuard Home، ونشر نماذج LLM محلية للتجربة والاستنتاج بدون إنترنت.',
+    'e3.role': 'مشغّل غرفة تحكم', 'e3.org': 'موانئ دبي — ميناء السخنة',
+    'e3.desc': 'مراقبة كاميرات المراقبة وأنظمة التحكم بالدخول والسلامة في بيئة ميناء دولي حيّ.',
+    'ct.badge': 'متاح للعمل',
+    'ct.h': 'لنتحدث عن موقعك القادم.',
+    'ct.sub': 'متاح لوظيفة بدوام كامل في ووردبريس أو تشغيل الأنظمة، وكذلك لمشاريع مختارة. تواصل مباشرة وأخبرني بما تحتاجه.',
+    'ct.wa': 'رسالة واتساب', 'ct.email': 'إرسال إيميل', 'ct.cv': 'تحميل السيرة الذاتية', 'ct.loc': 'السويس، مصر',
+    'ft.top': 'أعلى الصفحة ↑'
+  }
 };
-var lang='en';
-function applyLang(l){
-  lang=l==='ar'?'ar':'en';
-  root.lang=lang;root.dir=lang==='ar'?'rtl':'ltr';
-  document.querySelectorAll('[data-i18n]').forEach(function(el){var k=el.getAttribute('data-i18n'),v=D[lang][k];if(typeof v==='string')el.textContent=v;});
-  document.querySelectorAll('[data-i18n-html]').forEach(function(el){var k=el.getAttribute('data-i18n-html'),v=D[lang][k];if(typeof v==='string')el.innerHTML=v;});
-  ['hero.lede','work.h','svc.h','about.h','ct.h'].forEach(function(k){document.querySelectorAll('[data-i18n="'+k+'"]').forEach(function(el){var v=D[lang][k];if(typeof v==='string')el.innerHTML=v;});});
-  document.title=lang==='ar'?'عبدالرحمن وليد — مطوّر ووردبريس':'Abdelrahman Waleed — WordPress Developer';
-  var wa=lang==='ar'?'مرحبًا عبدالرحمن، اطلعت على موقعك وأود التحدث عن مشروع.':'Hi Abdelrahman, I saw your portfolio and want to discuss a project.';
-  document.querySelectorAll('.wa-link').forEach(function(a){a.href='https://wa.me/201274757241?text='+encodeURIComponent(wa);});
-  document.getElementById('langTxt').textContent=lang==='ar'?'EN':'AR';
-  try{localStorage.setItem('aw_lang',lang)}catch(e){}
-}
-var savedLang='en';try{savedLang=localStorage.getItem('aw_lang')||'en'}catch(e){}
-applyLang(savedLang);
-document.getElementById('langBtn').addEventListener('click',function(){applyLang(lang==='ar'?'en':'ar')});
 
-/* Drawer */
-var dw=document.getElementById('dw'),burger=document.getElementById('menuBtn');
-function closeDw(){dw.classList.remove('open');burger.setAttribute('aria-expanded','false');document.body.style.overflow=''}
-burger.addEventListener('click',function(){var open=dw.classList.toggle('open');burger.setAttribute('aria-expanded',open?'true':'false');document.body.style.overflow=open?'hidden':''});
-dw.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeDw)});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDw()});
+var CAPS = [
+  {
+    badge: '01 · BUILD & LAUNCH',
+    t_en: 'End-to-End Architecture', t_ar: 'بناء وإطلاق متكامل',
+    d_en: 'Hosting, DNS, Cloudflare, WordPress setup, theme architecture, and WooCommerce or Dokan configured around your business — shipped to a live domain you own.',
+    d_ar: 'الدومين وDNS وCloudflare وتثبيت ووردبريس وإعداد القالب ومتاجر WooCommerce أو Dokan حسب نشاطك — على دومين تملكه بالكامل.',
+    pts_en: ['Domain, DNS & Cloudflare SSL', 'WooCommerce & Dokan stores', 'Native Arabic RTL & English'],
+    pts_ar: ['الدومين وDNS وCloudflare SSL', 'متاجر WooCommerce وأسواق Dokan', 'واجهة عربية RTL وإنجليزية متزامنة'],
+    file: 'stack-config.sh', status: 'LIVE READY',
+    code: '$ setup --domain=client.com --edge=cloudflare\n[✓] SSL Full (Strict) active\n[✓] WordPress core + hardened wp-config.php\n[✓] WooCommerce + RTL locale configured\n[✓] Deployed to production URL'
+  },
+  {
+    badge: '02 · CUSTOM PLUGINS',
+    t_en: 'Custom Plugins & Hooks', t_ar: 'تطوير إضافات مخصصة وHooks',
+    d_en: 'Bespoke WordPress plugins, WooCommerce checkout & shipping hooks, ACF data schemas, and lightweight Gutenberg blocks without page-builder bloat.',
+    d_ar: 'تطوير إضافات ووردبريس مخصصة، تعديلات الدفع والشحن في WooCommerce، هياكل ACF، ومكونات Gutenberg خفيفة بدون تضخم.',
+    pts_en: ['Clean PHP plugin architecture', 'WooCommerce checkout & license hooks', 'Custom post types & ACF schemas'],
+    pts_ar: ['بنية إضافات PHP نظيفة وقابلة للتوسع', 'تعديلات الدفع والتسليم في WooCommerce', 'أنواع محتوى مخصصة وحقول ACF'],
+    file: 'aw-custom-fulfillment.php', status: 'PHP 8.x',
+    code: "<?php\nadd_action( 'woocommerce_order_completed', function ( $id ) {\n  $order = wc_get_order( $id );\n  aw_deliver_digital_assets( $order );\n} );"
+  },
+  {
+    badge: '03 · FIX & RESCUE',
+    t_en: 'Debugging & Recovery', t_ar: 'تشخيص وإصلاح الأعطال',
+    d_en: 'White screen of death, HTTP 500 errors, hacked files, broken checkouts, or sluggish queries. I isolate root causes in logs and PHP — not just symptoms.',
+    d_ar: 'الشاشة البيضاء، أخطاء 500، الملفات المخترقة، تعطل الدفع أو بطء الاستعلامات. أحدد السبب الجذري في السجلات وPHP.',
+    pts_en: ['Fatal error & debug log tracing', 'Plugin conflict isolation', 'Malware removal & core hardening'],
+    pts_ar: ['تتبع سجلات الأخطاء الحرجة', 'عزل وحل تعارض الإضافات', 'تنظيف الاختراق وتأمين النواة'],
+    file: 'wp-rescue.log', status: '200 OK',
+    code: '[!] Detected PHP Fatal error in legacy plugin\n[✓] Isolated offending hook & patched safely\n[✓] Verified wp-includes checksums (clean)\n[✓] Checkout & caching verified -> HTTP 200 OK'
+  },
+  {
+    badge: '04 · MANAGE & CARE',
+    t_en: 'Operations & Maintenance', t_ar: 'الإدارة والصيانة المستمرة',
+    d_en: 'Automated off-site backups, zero-downtime migrations, SSL, staged updates, and authenticated business email (DKIM / SPF / DMARC).',
+    d_ar: 'نسخ احتياطي تلقائي خارجي، نقل بدون توقف، شهادات SSL، تحديثات مختبرة، وبريد موثق (DKIM / SPF / DMARC).',
+    pts_en: ['Daily encrypted off-site backups', 'Zero-downtime host migrations', 'Authenticated email (SPF / DKIM / DMARC)'],
+    pts_ar: ['نسخ احتياطي يومي مشفر خارج السيرفر', 'نقل استضافة بدون توقف للموقع', 'توثيق البريد الإلكتروني SPF / DKIM / DMARC'],
+    file: 'ops-health.status', status: 'HEALTHY',
+    code: 'BACKUPS    :: Daily off-site encrypted\nMIGRATION  :: Zero-downtime DNS cutover\nEMAIL AUTH :: SPF + DKIM + DMARC PASS\nUPTIME     :: Monitored 24/7'
+  }
+];
 
-/* Header scroll */
-var hd=document.getElementById('hd');
-window.addEventListener('scroll',function(){hd.classList.toggle('stuck',scrollY>20)},{passive:true});
+(function () {
+  'use strict';
+  var root = document.documentElement;
+  var lang = 'en';
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/* Scroll reveals */
-var rvels=document.querySelectorAll('.rv');
-if('IntersectionObserver' in window){
-  var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -60px 0px'});
-  rvels.forEach(function(el){io.observe(el)});
-}else{rvels.forEach(function(el){el.classList.add('in')})}
-
-/* Active nav */
-var navLinks=[].slice.call(document.querySelectorAll('.nav a'));
-var secs=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'))}).filter(Boolean);
-if('IntersectionObserver' in window&&secs.length){
-  var nio=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting)navLinks.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id);});})},{rootMargin:'-40% 0px -40% 0px',threshold:0});
-  secs.forEach(function(s){nio.observe(s);});
-}
-
-/* Smooth scroll */
-var reduced=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
-document.querySelectorAll('a[href^="#"]').forEach(function(a){
-  a.addEventListener('click',function(e){
-    var id=a.getAttribute('href');
-    if(id.length<2)return;
-    var target=document.querySelector(id);
-    if(!target)return;
-    e.preventDefault();closeDw();
-    window.scrollTo({top:target.getBoundingClientRect().top+scrollY-parseInt(getComputedStyle(root).getPropertyValue('--hh'))-20,behavior:reduced?'auto':'smooth'});
+  /* ---------- theme ---------- */
+  var themeIcon = document.getElementById('themeIcon');
+  var SUN = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.7 17.7l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>';
+  var MOON = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+  function setTheme(t) {
+    root.setAttribute('data-theme', t);
+    if (themeIcon) themeIcon.innerHTML = t === 'dark' ? MOON : SUN;
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', t === 'dark' ? '#050507' : '#fbfbfd');
+    try { localStorage.setItem('aw_theme', t); } catch (e) {}
+  }
+  setTheme(root.getAttribute('data-theme') || 'dark');
+  document.getElementById('themeBtn').addEventListener('click', function () {
+    setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
   });
-});
 
+  /* ---------- subtle 3D ambient light-field canvas ---------- */
+  var canvas = document.getElementById('spaceCanvas');
+  if (canvas && !reduced) {
+    var ctx = canvas.getContext('2d');
+    var pts = [];
+    var W = 0, H = 0, mx = 0, my = 0;
+    function resizeCanvas() {
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = window.innerWidth; H = window.innerHeight;
+      canvas.width = W * dpr; canvas.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      pts = [];
+      var count = W < 700 ? 28 : 54;
+      for (var i = 0; i < count; i++) {
+        pts.push({
+          x: Math.random() * W,
+          y: Math.random() * H,
+          z: Math.random() * 1.4 + 0.3,
+          r: Math.random() * 1.4 + 0.5,
+          vx: (Math.random() - 0.5) * 0.14,
+          vy: (Math.random() - 0.5) * 0.14
+        });
+      }
+    }
+    window.addEventListener('resize', resizeCanvas);
+    window.addEventListener('pointermove', function (e) {
+      mx = (e.clientX / (W || 1) - 0.5) * 26;
+      my = (e.clientY / (H || 1) - 0.5) * 20;
+    });
+    resizeCanvas();
+    (function drawSpace() {
+      ctx.clearRect(0, 0, W, H);
+      var dark = root.getAttribute('data-theme') !== 'light';
+      ctx.fillStyle = dark ? 'rgba(180,205,255,0.34)' : 'rgba(15,40,90,0.16)';
+      for (var i = 0; i < pts.length; i++) {
+        var p = pts[i];
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < 0) p.x = W; if (p.x > W) p.x = 0;
+        if (p.y < 0) p.y = H; if (p.y > H) p.y = 0;
+        var px = p.x + mx * p.z * 0.35;
+        var py = p.y + my * p.z * 0.35;
+        ctx.beginPath();
+        ctx.arc(px, py, p.r * p.z, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      requestAnimationFrame(drawSpace);
+    })();
+  }
+
+  /* ---------- 3D Coverflow Stage ---------- */
+  var activeCf = 0;
+  var cfCards = [].slice.call(document.querySelectorAll('.cflow-card'));
+  var cfPills = [].slice.call(document.querySelectorAll('.stage-pill'));
+  var cflowStage = document.getElementById('cflowStage');
+  var cfPaused = false;
+
+  function renderCoverflow(idx) {
+    activeCf = (idx + cfCards.length) % cfCards.length;
+    var isMob = window.innerWidth < 680;
+    var spread = isMob ? 190 : 310;
+    cfCards.forEach(function (card, i) {
+      var offset = i - activeCf;
+      if (offset > 2) offset -= cfCards.length;
+      if (offset < -2) offset += cfCards.length;
+      var abs = Math.abs(offset);
+      var x = offset * spread;
+      var z = -abs * (isMob ? 130 : 180);
+      var rotY = offset * (isMob ? -18 : -26);
+      var scale = offset === 0 ? 1 : Math.max(0.72, 1 - abs * 0.14);
+      card.style.transform = 'translate3d(calc(-50% + ' + x + 'px), 0, ' + z + 'px) rotateY(' + rotY + 'deg) scale(' + scale + ')';
+      card.style.zIndex = 20 - abs;
+      card.style.opacity = abs > 2 ? 0 : (offset === 0 ? 1 : (abs === 1 ? 0.68 : 0.32));
+      card.style.filter = offset === 0 ? 'none' : 'brightness(0.72)';
+      card.classList.toggle('is-center', offset === 0);
+    });
+    cfPills.forEach(function (p, i) { p.classList.toggle('on', i === activeCf); });
+  }
+  cfCards.forEach(function (c, i) {
+    c.addEventListener('click', function (e) {
+      if (i !== activeCf) {
+        e.preventDefault();
+        renderCoverflow(i);
+      }
+    });
+  });
+  cfPills.forEach(function (p) {
+    p.addEventListener('click', function () { renderCoverflow(parseInt(p.getAttribute('data-slide'), 10)); });
+  });
+  document.getElementById('cfPrev').addEventListener('click', function () { renderCoverflow(activeCf - 1); });
+  document.getElementById('cfNext').addEventListener('click', function () { renderCoverflow(activeCf + 1); });
+  if (cflowStage) {
+    cflowStage.addEventListener('mouseenter', function () { cfPaused = true; });
+    cflowStage.addEventListener('mouseleave', function () { cfPaused = false; });
+  }
+  renderCoverflow(0);
+  window.addEventListener('resize', function () { renderCoverflow(activeCf); });
+  setInterval(function () {
+    if (!cfPaused && !reduced) renderCoverflow(activeCf + 1);
+  }, 5400);
+
+  /* ---------- 3D mouse tilt & specular shine on .tilt-3d ---------- */
+  if (!reduced && window.matchMedia('(pointer: fine)').matches) {
+    document.querySelectorAll('.tilt-3d').forEach(function (el) {
+      el.addEventListener('pointermove', function (e) {
+        var r = el.getBoundingClientRect();
+        var nx = (e.clientX - r.left) / r.width - 0.5;
+        var ny = (e.clientY - r.top) / r.height - 0.5;
+        el.style.transform = 'perspective(1000px) rotateX(' + (-ny * 6).toFixed(2) + 'deg) rotateY(' + (nx * 7).toFixed(2) + 'deg) translateY(-2px)';
+        el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+        el.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      });
+      el.addEventListener('pointerleave', function () {
+        el.style.transform = '';
+      });
+    });
+  }
+
+  /* ---------- capabilities interactive terminal ---------- */
+  var activeCap = 0;
+  var capBtns = document.querySelectorAll('.tilt-card[data-cap]');
+  var capBadge = document.getElementById('capBadge');
+  var capTitle = document.getElementById('capTitle');
+  var capDesc = document.getElementById('capDesc');
+  var capPoints = document.getElementById('capPoints');
+  var capTermFile = document.getElementById('capTermFile');
+  var capTermStatus = document.getElementById('capTermStatus');
+  var capTermCode = document.getElementById('capTermCode');
+
+  function renderCap(idx) {
+    activeCap = idx;
+    var c = CAPS[idx];
+    capBadge.textContent = c.badge;
+    capTitle.textContent = lang === 'ar' ? c.t_ar : c.t_en;
+    capDesc.textContent = lang === 'ar' ? c.d_ar : c.d_en;
+    var pts = lang === 'ar' ? c.pts_ar : c.pts_en;
+    capPoints.innerHTML = pts.map(function (p) { return '<li>' + p + '</li>'; }).join('');
+    capTermFile.textContent = c.file;
+    capTermStatus.textContent = c.status;
+    capTermCode.textContent = c.code;
+    capBtns.forEach(function (b, i) { b.classList.toggle('on', i === idx); });
+  }
+  capBtns.forEach(function (b) {
+    var i = parseInt(b.getAttribute('data-cap'), 10);
+    b.addEventListener('click', function () { renderCap(i); });
+    b.addEventListener('mouseenter', function () { renderCap(i); });
+  });
+
+  /* ---------- language ---------- */
+  function applyLang(l) {
+    lang = l === 'ar' ? 'ar' : 'en';
+    root.lang = lang;
+    root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    var dict = I18N[lang];
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var v = dict[el.getAttribute('data-i18n')];
+      if (typeof v === 'string') el.textContent = v;
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
+      var v = dict[el.getAttribute('data-i18n-html')];
+      if (typeof v === 'string') el.innerHTML = v;
+    });
+    if (dict['meta.title']) document.title = dict['meta.title'];
+    document.getElementById('langTxt').textContent = lang === 'ar' ? 'EN' : 'AR';
+    document.getElementById('langBtn').setAttribute('aria-label', lang === 'ar' ? 'Switch to English' : 'التبديل إلى العربية');
+    var msg = lang === 'ar'
+      ? 'مرحبًا عبدالرحمن، اطلعت على موقعك وأود التحدث عن مشروع.'
+      : 'Hi Abdelrahman, I saw your portfolio and want to discuss a project.';
+    document.querySelectorAll('.wa-link').forEach(function (a) {
+      a.href = 'https://wa.me/201274757241?text=' + encodeURIComponent(msg);
+    });
+    renderCap(activeCap);
+    try { localStorage.setItem('aw_lang', lang); } catch (e) {}
+  }
+  var initialLang = 'en';
+  try { initialLang = localStorage.getItem('aw_lang') || 'en'; } catch (e) {}
+  applyLang(initialLang);
+  document.getElementById('langBtn').addEventListener('click', function () {
+    applyLang(lang === 'ar' ? 'en' : 'ar');
+  });
+
+  /* ---------- copy pills ---------- */
+  document.querySelectorAll('.copy-pill').forEach(function (pill) {
+    var txtEl = pill.querySelector('.copy-txt');
+    var original = txtEl.textContent;
+    pill.addEventListener('click', function () {
+      var val = pill.getAttribute('data-copy');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(val).catch(function () {});
+      }
+      pill.classList.add('copied');
+      txtEl.textContent = lang === 'ar' ? 'تم النسخ ✓' : 'Copied ✓';
+      setTimeout(function () {
+        pill.classList.remove('copied');
+        txtEl.textContent = original;
+      }, 1800);
+    });
+  });
+
+  /* ---------- drawer ---------- */
+  var drawer = document.getElementById('drawer');
+  var menuBtn = document.getElementById('menuBtn');
+  function setDrawer(open) {
+    drawer.classList.toggle('open', open);
+    drawer.setAttribute('aria-hidden', open ? 'false' : 'true');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.body.classList.toggle('lock', open);
+  }
+  menuBtn.addEventListener('click', function () { setDrawer(!drawer.classList.contains('open')); });
+  drawer.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setDrawer(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setDrawer(false); });
+
+  /* ---------- scroll progress + reveal + nav spy ---------- */
+  var progress = document.getElementById('progress');
+  function onScroll() {
+    var doc = document.documentElement;
+    var top = doc.scrollTop || document.body.scrollTop;
+    var max = doc.scrollHeight - doc.clientHeight;
+    progress.style.transform = 'scaleX(' + (max > 0 ? top / max : 0) + ')';
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.08 });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  var links = [].slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var sections = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); }).filter(Boolean);
+  if ('IntersectionObserver' in window && sections.length) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id); });
+      });
+    }, { rootMargin: '-40% 0px -45% 0px', threshold: 0 });
+    sections.forEach(function (s) { spy.observe(s); });
+  }
+
+  var yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
 })();
 </script>
 </body>
