@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdelrahman-w.github.io/portfolio/sitemap.xml

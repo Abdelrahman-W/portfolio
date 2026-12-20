@@ -4,21 +4,38 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Abdelrahman Waleed — WordPress &amp; Plugin Developer</title>
-<meta name="description" content="Abdelrahman Waleed — WordPress and plugin developer in Suez, Egypt. Websites, custom plugins, WooCommerce stores, and production IT operations.">
+<meta name="description" content="Abdelrahman Waleed — WordPress and plugin developer in Suez, Egypt. Websites, custom plugins, WooCommerce stores, and IT operations.">
 <meta name="author" content="Abdelrahman Waleed">
 <meta name="theme-color" content="#050507">
 <meta property="og:title" content="Abdelrahman Waleed — WordPress &amp; Plugin Developer">
-<meta property="og:description" content="WordPress websites and custom plugins crafted with precision. E-commerce, marketplaces, LMS, and production ops.">
+<meta property="og:description" content="WordPress sites and the plugins behind them. E-commerce, marketplaces, LMS, and IT operations.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://abdelrahman-w.github.io/portfolio/">
+<meta property="og:url" content="https://abdelrahman-w.github.io/portfolio/">
+<meta property="og:site_name" content="Abdelrahman Waleed">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://abdelrahman-w.github.io/portfolio/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Abdelrahman Waleed portfolio hero">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Abdelrahman Waleed — WordPress &amp; Plugin Developer">
+<meta name="twitter:description" content="WordPress sites and the plugins behind them. E-commerce, marketplaces, LMS, and IT operations.">
+<meta name="twitter:image" content="https://abdelrahman-w.github.io/portfolio/assets/og-image.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23050507'/%3E%3Ccircle cx='25' cy='7' r='2.5' fill='%233b82f6'/%3E%3Ctext x='15' y='21' font-family='Arial,sans-serif' font-weight='700' font-size='13' fill='%23f5f5f7' text-anchor='middle'%3EAW%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"></noscript>
 <script>
-(function(){try{var t=localStorage.getItem('aw_theme')||'dark';document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','dark')}})();
+(function(){
+  var d=document.documentElement;
+  try{var t=localStorage.getItem('aw_theme')||'dark';d.setAttribute('data-theme',t)}catch(e){d.setAttribute('data-theme','dark')}
+  try{var l=localStorage.getItem('aw_lang');if(l==='ar'){d.lang='ar';d.dir='rtl'}}catch(e){}
+})();
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Abdelrahman Waleed","jobTitle":"WordPress & Plugin Developer","email":"mailto:abdelrahman959@gmail.com","telephone":"+201274757241","address":{"@type":"PostalAddress","addressLocality":"Suez","addressCountry":"EG"},"knowsAbout":["WordPress","WordPress Plugins","WooCommerce","PHP","JavaScript","Linux","Cloudflare"]}
+{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Abdelrahman Waleed","jobTitle":"WordPress & Plugin Developer","url":"https://abdelrahman-w.github.io/portfolio/","image":"https://abdelrahman-w.github.io/portfolio/assets/og-image.jpg","email":"abdelrahman959@gmail.com","telephone":"+201274757241","address":{"@type":"PostalAddress","addressLocality":"Suez","addressCountry":"EG"},"sameAs":["https://github.com/Abdelrahman-W"],"knowsAbout":["WordPress","WordPress Plugins","WooCommerce","PHP","JavaScript","Linux","Cloudflare"]}}
 </script>
 <style>
 /* ---------- tokens ---------- */
@@ -31,16 +48,18 @@
   --ink:#f5f5f7;
   --ink2:#d2d4dc;
   --muted:#9898a6;
-  --faint:#636370;
+  --faint:#8a8a96;
   --line:rgba(255,255,255,.09);
   --line2:rgba(255,255,255,.18);
   --rim:rgba(255,255,255,.14);
-  --acc:#3b82f6;
+  --acc:#2563eb;
   --acc2:#60a5fa;
-  --acc-soft:rgba(59,130,246,.14);
-  --acc-glow:rgba(59,130,246,.24);
+  --acc-hover:#1d4ed8;
+  --acc-soft:rgba(37,99,235,.14);
+  --acc-glow:rgba(37,99,235,.24);
   --ok:#30d158;
   --ok-soft:rgba(48,209,88,.14);
+  --failed:#e5484d;
   --on-acc:#ffffff;
   --shadow-3d:0 40px 90px -25px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.12);
   --shadow-card:0 24px 60px -26px rgba(0,0,0,.8);
@@ -60,20 +79,23 @@ html[data-theme="light"]{
   --ink:#1d1d1f;
   --ink2:#3a3a3c;
   --muted:#636369;
-  --faint:#86868b;
+  --faint:#6e6e73;
   --line:rgba(0,0,0,.1);
   --line2:rgba(0,0,0,.2);
   --rim:rgba(255,255,255,.95);
   --acc:#0066cc;
-  --acc2:#0071e3;
+  --acc2:#0057b8;
+  --acc-hover:#0057b8;
   --acc-soft:rgba(0,102,204,.1);
   --acc-glow:rgba(0,102,204,.14);
-  --ok:#16a34a;
+  --failed:#b42318;
+  --ok:#166534;
   --ok-soft:rgba(22,163,74,.12);
   --shadow-3d:0 36px 80px -24px rgba(15,23,42,.2),0 0 0 1px rgba(0,0,0,.08);
   --shadow-card:0 20px 50px -24px rgba(15,23,42,.14);
 }
 html[lang="ar"]{--ff:var(--fa)}
+html[lang="ar"] body{line-height:1.7}
 
 /* ---------- base ---------- */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -93,13 +115,14 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:clamp(20px,4vw,44px)}
 .skip{position:fixed;top:-70px;inset-inline-start:16px;z-index:500;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:13px;font-weight:600;transition:top .25s}
 .skip:focus{top:12px}
+.vh{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 
 /* ---------- interactive ambient 3D space canvas ---------- */
 #spaceCanvas{
   position:fixed;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none;
 }
 .ambient-glow{
-  position:fixed;inset-block-start:-220px;inset-inline-start:50%;translate:-50% 0;
+  position:fixed;inset-block-start:-220px;inset-inline:0;margin-inline:auto;
   width:min(1100px,100vw);height:540px;z-index:-1;pointer-events:none;
   background:radial-gradient(ellipse 60% 50% at 50% 25%,var(--acc-glow),transparent 72%);
   filter:blur(40px);
@@ -123,7 +146,7 @@ html[dir="rtl"] .progress{transform-origin:100% 50%}
   width:32px;height:32px;border-radius:9px;
   background:linear-gradient(145deg,var(--surface-solid),var(--surface2));
   border:1px solid var(--line2);box-shadow:inset 0 1px 0 var(--rim);
-  display:grid;place-items:center;font-family:var(--fm);font-size:11.5px;font-weight:700;
+  display:grid;place-items:center;font-family:var(--fm);font-size:11.5px;font-weight:600;
   color:var(--ink);flex:0 0 auto;
 }
 .logo-name{font-size:14px;font-weight:600;letter-spacing:-.02em;white-space:nowrap}
@@ -152,7 +175,7 @@ html[dir="rtl"] .progress{transform-origin:100% 50%}
   box-shadow:inset 0 1px 0 rgba(255,255,255,.25);
   transition:transform .2s var(--ease),background .2s;
 }
-.hd-cta:hover{background:var(--acc2);transform:translateY(-1px)}
+.hd-cta:hover{background:var(--acc-hover);transform:translateY(-1px)}
 .burger{display:none}
 @media(max-width:920px){.nav,.hd-cta{display:none}.burger{display:inline-flex}}
 
@@ -163,7 +186,7 @@ html[dir="rtl"] .progress{transform-origin:100% 50%}
   backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);
   padding:calc(var(--hh) + 28px) clamp(24px,6vw,48px) 32px;
   display:flex;flex-direction:column;justify-content:space-between;
-  transform:translateY(-102%);transition:transform .45s var(--ease);visibility:hidden;
+  transform:translateY(-102%);transition:transform .45s var(--ease),visibility .45s;visibility:hidden;
 }
 .drawer.open{transform:none;visibility:visible}
 .drawer-nav{display:flex;flex-direction:column}
@@ -189,7 +212,7 @@ html[lang="ar"] .d-link{letter-spacing:0}
   background:var(--acc);color:var(--on-acc);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 12px 30px -10px var(--acc-glow);
 }
-.btn-acc:hover{background:var(--acc2)}
+.btn-acc:hover{background:var(--acc-hover)}
 .btn-glass{
   background:var(--surface);border-color:var(--line2);color:var(--ink);
   backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 var(--rim);
@@ -213,8 +236,7 @@ html[dir="rtl"] .arr{transform:scaleX(-1)}
 .hero-title{
   font-size:clamp(30px,4.3vw,54px);font-weight:700;line-height:1.06;letter-spacing:-.04em;
   margin:14px auto 12px;max-width:22ch;text-wrap:balance;
-  background:linear-gradient(180deg,var(--ink) 40%,var(--muted) 125%);
-  -webkit-background-clip:text;background-clip:text;color:transparent;
+  color:var(--ink);
 }
 html[lang="ar"] .hero-title{line-height:1.22;letter-spacing:0;max-width:24ch}
 .hero-sub{
@@ -225,17 +247,18 @@ html[lang="ar"] .hero-title{line-height:1.22;letter-spacing:0;max-width:24ch}
 
 /* 3D Coverflow Stage */
 .stage-wrap{
+  --cf-w:min(580px,84vw);
   position:relative;max-width:1120px;margin-inline:auto;
   perspective:1500px;perspective-origin:50% 45%;
 }
 .stage-track{
-  position:relative;height:clamp(236px,26vw,372px);
+  position:relative;height:calc(var(--cf-w) * .625);
   transform-style:preserve-3d;
   touch-action:pan-y;
 }
 .cflow-card{
   position:absolute;top:0;left:50%;
-  width:min(580px,84vw);aspect-ratio:16/10;
+  width:var(--cf-w);aspect-ratio:16/10;
   border-radius:18px;overflow:hidden;
   background:var(--surface-solid);
   border:1px solid var(--line2);
@@ -270,7 +293,7 @@ html[data-theme="light"] .cflow-gloss{opacity:.18}
   font-size:12px;font-weight:600;white-space:nowrap;flex:0 0 auto;
   transition:background .2s;
 }
-.cflow-cta:hover{background:var(--acc2)}
+.cflow-cta:hover{background:var(--acc-hover)}
 
 /* Stage Controls */
 .stage-nav{
@@ -282,7 +305,6 @@ html[data-theme="light"] .cflow-gloss{opacity:.18}
   display:grid;place-items:center;font-size:14px;transition:border-color .2s,background .2s;
 }
 .stage-arrow:hover{border-color:var(--acc);background:var(--surface2)}
-html[dir="rtl"] .stage-arrow{transform:scaleX(-1)}
 .stage-pills{
   display:inline-flex;flex-wrap:wrap;justify-content:center;gap:6px;
   padding:4px;border-radius:999px;background:var(--surface);border:1px solid var(--line);
@@ -298,6 +320,7 @@ html[dir="rtl"] .stage-arrow{transform:scaleX(-1)}
 /* ---------- sections ---------- */
 .sec{position:relative;padding:clamp(72px,9vw,128px) 0;border-top:1px solid var(--line)}
 .sec-head{text-align:center;max-width:700px;margin:0 auto clamp(40px,5.5vw,68px)}
+#about .sec-head{text-align:start;max-width:620px;margin-inline:0}
 .kicker{
   display:inline-block;font-family:var(--fm);font-size:11.5px;font-weight:600;
   letter-spacing:.08em;text-transform:uppercase;color:var(--acc2);margin-bottom:12px;
@@ -364,17 +387,6 @@ html[lang="ar"] .sc-tags span{font-family:var(--fa)}
 .sc-link:hover{gap:12px}
 
 /* ---------- capabilities: interactive 3D tilt glass + live switcher ---------- */
-.cap-tabs{
-  display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:28px;
-}
-.cap-tab{
-  padding:9px 18px;border-radius:999px;border:1px solid var(--line);
-  background:var(--surface);font-size:13px;font-weight:600;color:var(--muted);
-  backdrop-filter:blur(12px);transition:all .25s var(--ease);
-}
-.cap-tab:hover{color:var(--ink);border-color:var(--line2)}
-.cap-tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-
 .cap-stage{
   display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch;
   padding:clamp(22px,3vw,34px);border-radius:26px;
@@ -388,7 +400,9 @@ html[lang="ar"] .sc-tags span{font-family:var(--fa)}
   color:var(--acc2);background:var(--acc-soft);padding:4px 10px;border-radius:999px;
   direction:ltr;unicode-bidi:isolate;
 }
-.cap-stage-copy h3{font-size:clamp(24px,2.6vw,32px);font-weight:700;letter-spacing:-.025em}
+html[lang="ar"] .cap-badge{font-family:var(--fa);direction:rtl}
+.cap-stage-copy h3{font-size:clamp(24px,2.6vw,32px);font-weight:700;letter-spacing:-.025em;line-height:1.3}
+html[lang="ar"] .cap-stage-copy h3{letter-spacing:0}
 .cap-stage-copy p{font-size:15px;color:var(--muted);line-height:1.7}
 .cap-points{display:flex;flex-direction:column;gap:8px;margin-top:4px}
 .cap-points li{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--ink2)}
@@ -408,6 +422,8 @@ html[lang="ar"] .sc-tags span{font-family:var(--fa)}
 }
 .cap-term-status{color:#30d158;font-weight:600}
 .cap-term-code{white-space:pre-wrap}
+.cap-term-note{margin-top:14px;padding-top:10px;border-top:1px solid rgba(255,255,255,.08);font-size:10.5px;color:#7e8599;letter-spacing:.04em;text-transform:uppercase}
+html[lang="ar"] .cap-term-note{font-family:var(--fa);letter-spacing:0;direction:rtl;text-align:right;text-transform:none}
 
 /* 4 glass tilt pillars */
 .pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
@@ -421,8 +437,8 @@ html[lang="ar"] .sc-tags span{font-family:var(--fa)}
 .tilt-card.tilting{transition:border-color .28s}
 .tilt-card:hover,.tilt-card.on{border-color:var(--acc)}
 .tilt-num{font-family:var(--fm);font-size:11px;font-weight:600;color:var(--acc2);margin-bottom:12px;display:block}
-.tilt-card h4{font-size:16.5px;font-weight:650;margin-bottom:6px}
-.tilt-card p{font-size:13px;color:var(--muted);line-height:1.6}
+.tilt-name{display:block;font-size:16.5px;font-weight:600;margin-bottom:6px;line-height:1.3}
+.tilt-desc{display:block;font-size:13px;color:var(--muted);line-height:1.6}
 
 /* ---------- process: editorial numbered rail ---------- */
 .proc-rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line2)}
@@ -441,11 +457,11 @@ html[dir="rtl"] .proc-step{padding:32px 0 8px 28px}
 .proc-step:hover::before{background:var(--acc);box-shadow:0 0 0 4px var(--acc-soft)}
 .proc-n{
   font-family:var(--fm);font-size:clamp(34px,3.2vw,46px);font-weight:600;line-height:1;
-  color:transparent;-webkit-text-stroke:1px var(--line2);
+  color:transparent;-webkit-text-stroke:1px var(--faint);
   margin-bottom:16px;transition:color .25s,-webkit-text-stroke-color .25s;
 }
 .proc-step:hover .proc-n{color:var(--acc);-webkit-text-stroke-color:var(--acc)}
-.proc-step h3{font-size:18px;font-weight:650;margin-bottom:8px}
+.proc-step h3{font-size:18px;font-weight:600;margin-bottom:8px;line-height:1.3}
 .proc-step p{font-size:13.5px;color:var(--muted);line-height:1.65}
 
 /* ---------- about ---------- */
@@ -474,7 +490,7 @@ html[lang="ar"] .fact span{font-family:var(--fa)}
 }
 .exp-card.now{border-color:var(--line)}
 .exp-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:4px}
-.exp-top h3{font-size:16.5px;font-weight:650}
+.exp-top h3{font-size:16.5px;font-weight:600;line-height:1.3}
 .exp-badge{font-family:var(--fm);font-size:10.5px;font-weight:600;color:var(--ok);background:var(--ok-soft);padding:3px 9px;border-radius:999px}
 html[lang="ar"] .exp-badge{font-family:var(--fa)}
 .exp-org{font-size:12.5px;color:var(--faint);margin-bottom:8px}
@@ -509,6 +525,7 @@ html[lang="ar"] .contact-h{line-height:1.25;letter-spacing:0}
 }
 .copy-pill:hover{border-color:var(--acc);color:var(--ink)}
 .copy-pill.copied{border-color:var(--ok);color:var(--ok)}
+.copy-pill.failed{border-color:var(--failed);color:var(--failed)}
 
 /* ---------- footer ---------- */
 .ft{border-top:1px solid var(--line);padding:26px 0;font-size:12.5px;color:var(--muted)}
@@ -534,7 +551,7 @@ html[lang="ar"] .contact-h{line-height:1.25;letter-spacing:0}
 .cv-modal.open .cv-box{transform:none}
 .cv-head{
   display:flex;align-items:center;justify-content:space-between;gap:12px;
-  padding:10px 12px 10px 16px;border-bottom:1px solid var(--line);background:var(--surface-solid);
+  padding-block:10px;padding-inline:16px 12px;border-bottom:1px solid var(--line);background:var(--surface-solid);
 }
 .cv-title{
   font-family:var(--fm);font-size:11.5px;font-weight:600;letter-spacing:.08em;
@@ -547,7 +564,7 @@ html[lang="ar"] .cv-title{font-family:var(--fa);letter-spacing:0}
   font-size:12.5px;font-weight:600;display:inline-flex;align-items:center;gap:6px;
   transition:background .2s;
 }
-.cv-dl:hover{background:var(--acc2)}
+.cv-dl:hover{background:var(--acc-hover)}
 .cv-close{
   width:34px;height:34px;border-radius:999px;border:1px solid var(--line2);
   display:grid;place-items:center;color:var(--ink);background:var(--surface);
@@ -585,13 +602,16 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
   /* lighter rendering for phone GPUs: opaque surfaces instead of stacked blurs */
   :root{--surface:rgba(17,19,26,.94);--surface2:rgba(26,29,40,.94)}
   html[data-theme="light"]{--surface:rgba(255,255,255,.96);--surface2:rgba(236,236,240,.96)}
-  .hd,.drawer,.showcase,.cap-stage,.glass-panel,.contact-panel,.tilt-card,.cflow-bar{backdrop-filter:none;-webkit-backdrop-filter:none}
-  .cflow-card{width:88vw}
+  .hd,.drawer,.showcase,.cap-stage,.glass-panel,.contact-panel,.tilt-card,.cflow-bar,.btn-glass,.hero-pill,.stage-pills,.stage-arrow{backdrop-filter:none;-webkit-backdrop-filter:none}
+  .stage-wrap{--cf-w:88vw}
   .cflow-bar{inset-inline:8px;inset-block-end:8px;padding:8px 10px;gap:8px}
   .cflow-title{font-size:12.5px}
   .cflow-sub{font-size:10px}
   .cflow-cta{padding:6px 10px;font-size:11px}
-  .pillars,.facts{grid-template-columns:1fr}
+  .pillars{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tilt-card{padding:16px}
+  .logo{min-height:44px}
+  .sc-link{min-height:44px;align-items:center}
   .hero-acts,.contact-acts{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
   .hero-acts .btn:first-child,.contact-acts .btn:first-child{grid-column:1/-1}
   .btn{width:100%}
@@ -599,10 +619,28 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
   .stage-pills{
     flex:1;flex-wrap:nowrap;justify-content:flex-start;
     overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+    scroll-snap-type:x proximity;
+    mask-image:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 24px),transparent 100%);
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 24px),transparent 100%);
   }
   .stage-pills::-webkit-scrollbar{display:none}
-  .stage-pill{flex:0 0 auto}
-  .vf-btn{width:38px;height:38px}
+  .stage-pill{flex:0 0 auto;scroll-snap-align:center}
+  .tool,.tool.icon{height:44px;min-width:44px}
+  .tool.icon{width:44px}
+  .tool:not(.icon){width:auto;padding:0 14px}
+  .stage-arrow{width:44px;height:44px}
+  .stage-pill{padding:13px 14px}
+  .cflow-cta{padding:13px 14px;font-size:12px}
+  .cv-dl{height:44px}
+  .cv-close{width:44px;height:44px}
+  .copy-pill{padding:13px 14px}
+  .ft-links a,.drawer-foot a{display:inline-block;padding-block:12px}
+  .proc-step p,.exp-desc,.cap-points li{font-size:14.5px;line-height:1.7}
+  .tilt-desc{font-size:14px}
+  .cflow-sub{font-size:11px}
+}
+@media(max-width:400px){
+  .logo-name{display:none}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -614,7 +652,7 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
 <body>
 <canvas id="spaceCanvas" aria-hidden="true"></canvas>
 <div class="ambient-glow" aria-hidden="true"></div>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="hd">
@@ -623,7 +661,7 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
       <span class="logo-mark">AW</span>
       <span class="logo-name">Abdelrahman Waleed</span>
     </a>
-    <nav class="nav" aria-label="Primary">
+    <nav class="nav" aria-label="Primary" data-i18n-aria="aria.primary">
       <a href="#work" data-i18n="nav.work">Work</a>
       <a href="#capabilities" data-i18n="nav.services">Capabilities</a>
       <a href="#process" data-i18n="nav.process">Process</a>
@@ -632,11 +670,11 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
     </nav>
     <div class="tools">
       <button class="tool" id="langBtn" type="button" aria-label="Switch language"><span id="langTxt">AR</span></button>
-      <button class="tool icon" id="themeBtn" type="button" aria-label="Toggle theme">
+      <button class="tool icon" id="themeBtn" type="button" aria-label="Toggle theme" data-i18n-aria="aria.theme">
         <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
       </button>
       <a class="hd-cta" href="#contact" data-i18n="nav.talk">Let's talk</a>
-      <button class="tool icon burger" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer">
+      <button class="tool icon burger" id="menuBtn" type="button" aria-label="Menu" data-i18n-aria="aria.menu" aria-expanded="false" aria-controls="drawer">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 17h16"/></svg>
       </button>
     </div>
@@ -644,7 +682,7 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
 </header>
 
 <div class="drawer" id="drawer" aria-hidden="true">
-  <nav class="drawer-nav" aria-label="Mobile">
+  <nav class="drawer-nav" aria-label="Mobile" data-i18n-aria="aria.mobile">
     <a class="d-link" href="#work" data-i18n="nav.work">Work</a>
     <a class="d-link" href="#capabilities" data-i18n="nav.services">Capabilities</a>
     <a class="d-link" href="#process" data-i18n="nav.process">Process</a>
@@ -663,8 +701,8 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
   <section class="hero" id="top">
     <div class="wrap">
       <div class="hero-pill"><span class="dot"></span><span data-i18n="hero.status">Available for work · WordPress &amp; Plugins</span></div>
-      <h1 class="hero-title" data-i18n-html="hero.title">WordPress websites &amp; plugins crafted with precision.</h1>
-      <p class="hero-sub" data-i18n="hero.lede">From bare hosting, DNS and Linux servers to custom plugins and live bilingual storefronts — five production sites and seven paying clients delivered.</p>
+      <h1 class="hero-title" data-i18n-html="hero.title"><span class="vh">Abdelrahman Waleed</span> WordPress sites &amp; the plugins behind them.</h1>
+      <p class="hero-sub" data-i18n="hero.lede">From bare hosting, DNS and Linux servers to custom plugins and bilingual storefronts — five live sites and seven paying clients so far.</p>
       <div class="hero-acts">
         <a class="btn btn-acc" href="#work"><span data-i18n="hero.cta1">Explore showcase</span><svg class="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-glass wa-link" href="https://wa.me/201274757241" target="_blank" rel="noopener" data-i18n="hero.cta3">WhatsApp</a>
@@ -678,7 +716,7 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
       <div class="stage-wrap" id="cflowStage">
         <div class="stage-track" id="cflowTrack">
           <div class="cflow-card" data-idx="0">
-            <img src="assets/eg-app.jpg" alt="Eg App website" width="1600" height="1000" decoding="async" fetchpriority="high">
+            <img src="assets/eg-app.jpg" srcset="assets/eg-app-580.jpg 580w, assets/eg-app.jpg 1200w" sizes="(max-width:690px) 88vw, 580px" alt="Eg App homepage — WordPress agency site and bilingual digital store" width="1200" height="674" decoding="async" fetchpriority="high">
             <div class="cflow-gloss"></div>
             <div class="cflow-bar">
               <div class="cflow-info"><div class="cflow-title" data-i18n="cf0.t">Eg App — Agency &amp; Digital Store</div><div class="cflow-sub">eg-app.com · WooCommerce · AR / EN</div></div>
@@ -686,7 +724,7 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
             </div>
           </div>
           <div class="cflow-card" data-idx="1">
-            <img src="assets/nagafastore.jpg" alt="Nagafa Store website" width="1400" height="875" decoding="async">
+            <img src="assets/nagafastore.jpg" srcset="assets/nagafastore-580.jpg 580w, assets/nagafastore.jpg 1400w" sizes="(max-width:690px) 88vw, 580px" alt="Nagafa Store homepage — chandelier cleaning and installation services" width="1400" height="876" decoding="async">
             <div class="cflow-gloss"></div>
             <div class="cflow-bar">
               <div class="cflow-info"><div class="cflow-title" data-i18n="cf1.t">Nagafa Store — Service &amp; Content Hub</div><div class="cflow-sub">nagafastore.com · WordPress · Local SEO</div></div>
@@ -694,7 +732,7 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
             </div>
           </div>
           <div class="cflow-card" data-idx="2">
-            <img src="assets/farha.jpg" alt="Farha website" width="1600" height="1000" decoding="async">
+            <img src="assets/farha.jpg" srcset="assets/farha-580.jpg 580w, assets/farha.jpg 1200w" sizes="(max-width:690px) 88vw, 580px" alt="Farha homepage — multi-vendor wedding marketplace" width="1200" height="675" decoding="async">
             <div class="cflow-gloss"></div>
             <div class="cflow-bar">
               <div class="cflow-info"><div class="cflow-title" data-i18n="cf2.t">Farha — Wedding Marketplace</div><div class="cflow-sub">farha.wuaze.com · Dokan · Multi-vendor</div></div>
@@ -702,7 +740,7 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
             </div>
           </div>
           <div class="cflow-card" data-idx="3">
-            <img src="assets/tamayoz.jpg" alt="Tamayoz website" width="1600" height="1000" decoding="async">
+            <img src="assets/tamayoz.jpg" srcset="assets/tamayoz-580.jpg 580w, assets/tamayoz.jpg 1200w" sizes="(max-width:690px) 88vw, 580px" alt="Tamayoz homepage — online learning platform" width="1200" height="675" decoding="async">
             <div class="cflow-gloss"></div>
             <div class="cflow-bar">
               <div class="cflow-info"><div class="cflow-title" data-i18n="cf3.t">Tamayoz — Learning Platform</div><div class="cflow-sub">tamayoz.wuaze.com · LearnPress · LMS</div></div>
@@ -710,7 +748,7 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
             </div>
           </div>
           <div class="cflow-card" data-idx="4">
-            <img src="assets/screen-eg.jpg" alt="Screen EG website" width="1600" height="1000" decoding="async">
+            <img src="assets/screen-eg.jpg" srcset="assets/screen-eg-580.jpg 580w, assets/screen-eg.jpg 1200w" sizes="(max-width:690px) 88vw, 580px" alt="Screen EG homepage — digital signage product catalogue" width="1200" height="674" decoding="async">
             <div class="cflow-gloss"></div>
             <div class="cflow-bar">
               <div class="cflow-info"><div class="cflow-title" data-i18n="cf4.t">Screen EG — Digital Signage Catalogue</div><div class="cflow-sub">screen.eg-app.com · WooCommerce · AR / EN</div></div>
@@ -720,15 +758,18 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
         </div>
 
         <div class="stage-nav">
-          <button class="stage-arrow" id="cfPrev" type="button" aria-label="Previous project">←</button>
-          <div class="stage-pills" role="tablist" aria-label="Select project">
+          <button class="stage-arrow" id="cfPrev" type="button" aria-label="Previous project" data-i18n-aria="aria.prev">←</button>
+          <div class="stage-pills" role="group" aria-label="Select project" data-i18n-aria="aria.select">
             <button class="stage-pill on" type="button" data-slide="0">Eg App</button>
             <button class="stage-pill" type="button" data-slide="1">Nagafa Store</button>
             <button class="stage-pill" type="button" data-slide="2">Farha</button>
             <button class="stage-pill" type="button" data-slide="3">Tamayoz</button>
             <button class="stage-pill" type="button" data-slide="4">Screen EG</button>
           </div>
-          <button class="stage-arrow" id="cfNext" type="button" aria-label="Next project">→</button>
+          <button class="stage-arrow" id="cfNext" type="button" aria-label="Next project" data-i18n-aria="aria.next">→</button>
+          <button class="stage-arrow" id="cfPause" type="button" aria-label="Pause slideshow">
+            <svg id="cfPauseIcon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+          </button>
         </div>
       </div>
     </div>
@@ -739,7 +780,7 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="kicker" data-i18n="work.kicker">01 — Selected Work</span>
-        <h2 class="sec-h" data-i18n="work.h">Live websites in production.</h2>
+        <h2 class="sec-h" data-i18n="work.h">Live WordPress builds.</h2>
         <p class="sec-sub" data-i18n="work.sub">Five WordPress builds across digital commerce, local services, multi-vendor marketplaces, e-learning, and hardware catalogues.</p>
       </div>
 
@@ -747,7 +788,7 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
         <article class="showcase reveal">
           <div class="sc-media-wrap">
             <a class="sc-media tilt-3d" href="https://eg-app.com" target="_blank" rel="noopener" aria-label="Eg App live site">
-              <img src="assets/eg-app.jpg" alt="Eg App homepage" width="1600" height="1000" decoding="async" loading="lazy">
+              <img src="assets/eg-app.jpg" alt="Eg App homepage — WordPress agency site and bilingual digital store" width="1200" height="674" decoding="async" loading="lazy">
               <span class="sc-shine"></span>
             </a>
           </div>
@@ -763,7 +804,7 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
         <article class="showcase flip reveal">
           <div class="sc-media-wrap">
             <a class="sc-media tilt-3d" href="https://nagafastore.com/" target="_blank" rel="noopener" aria-label="Nagafa Store live site">
-              <img src="assets/nagafastore.jpg" alt="Nagafa Store homepage" width="1400" height="875" loading="lazy" decoding="async">
+              <img src="assets/nagafastore.jpg" alt="Nagafa Store homepage — chandelier cleaning, installation and maintenance" width="1400" height="876" loading="lazy" decoding="async">
               <span class="sc-shine"></span>
             </a>
           </div>
@@ -779,7 +820,7 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
         <article class="showcase reveal">
           <div class="sc-media-wrap">
             <a class="sc-media tilt-3d" href="https://farha.wuaze.com" target="_blank" rel="noopener" aria-label="Farha live site">
-              <img src="assets/farha.jpg" alt="Farha homepage" width="1600" height="1000" decoding="async" loading="lazy">
+              <img src="assets/farha.jpg" alt="Farha homepage — multi-vendor wedding marketplace" width="1200" height="675" decoding="async" loading="lazy">
               <span class="sc-shine"></span>
             </a>
           </div>
@@ -795,7 +836,7 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
         <article class="showcase flip reveal">
           <div class="sc-media-wrap">
             <a class="sc-media tilt-3d" href="https://tamayoz.wuaze.com" target="_blank" rel="noopener" aria-label="Tamayoz live site">
-              <img src="assets/tamayoz.jpg" alt="Tamayoz homepage" width="1600" height="1000" decoding="async" loading="lazy">
+              <img src="assets/tamayoz.jpg" alt="Tamayoz homepage — online learning platform for Gulf curricula" width="1200" height="675" decoding="async" loading="lazy">
               <span class="sc-shine"></span>
             </a>
           </div>
@@ -811,7 +852,7 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
         <article class="showcase reveal">
           <div class="sc-media-wrap">
             <a class="sc-media tilt-3d" href="https://screen.eg-app.com" target="_blank" rel="noopener" aria-label="Screen EG live site">
-              <img src="assets/screen-eg.jpg" alt="Screen EG homepage" width="1600" height="1000" decoding="async" loading="lazy">
+              <img src="assets/screen-eg.jpg" alt="Screen EG homepage — digital signage and commercial hardware catalogue" width="1200" height="674" decoding="async" loading="lazy">
               <span class="sc-shine"></span>
             </a>
           </div>
@@ -833,11 +874,11 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
       <div class="sec-head reveal">
         <span class="kicker" data-i18n="svc.kicker">02 — Capabilities</span>
         <h2 class="sec-h" data-i18n="svc.h">Everything from server to plugin.</h2>
-        <p class="sec-sub" data-i18n="svc.sub">Explore how I build, extend, rescue, and maintain production WordPress platforms.</p>
+        <p class="sec-sub" data-i18n="svc.sub">How I build, extend, fix and maintain WordPress platforms that are already live.</p>
       </div>
 
       <div class="cap-stage reveal">
-        <div class="cap-stage-copy">
+        <div class="cap-stage-copy" aria-live="polite">
           <span class="cap-badge" id="capBadge">01 · BUILD &amp; LAUNCH</span>
           <h3 id="capTitle">End-to-End Architecture</h3>
           <p id="capDesc">Hosting, DNS, Cloudflare, WordPress setup, theme architecture, and WooCommerce or Dokan configured around your business — shipped to a live domain you own.</p>
@@ -850,29 +891,30 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
         <div class="cap-terminal">
           <div class="cap-term-head"><span id="capTermFile">stack-config.sh</span><span class="cap-term-status" id="capTermStatus">READY</span></div>
           <pre class="cap-term-code" id="capTermCode"></pre>
+          <p class="cap-term-note" data-i18n="cap.note">Illustrative sample output</p>
         </div>
       </div>
 
       <div class="pillars reveal">
-        <button class="tilt-card tilt-3d on" type="button" data-cap="0">
-          <span class="tilt-num">01</span>
-          <h4 data-i18n="s1.t">Build &amp; Launch</h4>
-          <p data-i18n="s1.s">Full setup from blank hosting to a live bilingual site.</p>
+        <button class="tilt-card tilt-3d on" type="button" data-cap="0" aria-pressed="true">
+          <span class="tilt-num" data-num="01">01</span>
+          <span class="tilt-name" data-i18n="s1.t">Build &amp; Launch</span>
+          <span class="tilt-desc" data-i18n="s1.s">Full setup from blank hosting to a live bilingual site.</span>
         </button>
-        <button class="tilt-card tilt-3d" type="button" data-cap="1">
-          <span class="tilt-num">02</span>
-          <h4 data-i18n="s4.t">Custom Plugins</h4>
-          <p data-i18n="s4.s">PHP plugins, WooCommerce hooks, and ACF schemas.</p>
+        <button class="tilt-card tilt-3d" type="button" data-cap="1" aria-pressed="false">
+          <span class="tilt-num" data-num="02">02</span>
+          <span class="tilt-name" data-i18n="s4.t">Custom Plugins</span>
+          <span class="tilt-desc" data-i18n="s4.s">PHP plugins, WooCommerce hooks, and ACF schemas.</span>
         </button>
-        <button class="tilt-card tilt-3d" type="button" data-cap="2">
-          <span class="tilt-num">03</span>
-          <h4 data-i18n="s2.t">Fix &amp; Rescue</h4>
-          <p data-i18n="s2.s">HTTP 500 errors, plugin conflicts, and malware cleanup.</p>
+        <button class="tilt-card tilt-3d" type="button" data-cap="2" aria-pressed="false">
+          <span class="tilt-num" data-num="03">03</span>
+          <span class="tilt-name" data-i18n="s2.t">Fix &amp; Rescue</span>
+          <span class="tilt-desc" data-i18n="s2.s">HTTP 500 errors, plugin conflicts, and malware cleanup.</span>
         </button>
-        <button class="tilt-card tilt-3d" type="button" data-cap="3">
-          <span class="tilt-num">04</span>
-          <h4 data-i18n="s3.t">Manage &amp; Care</h4>
-          <p data-i18n="s3.s">Off-site backups, zero-downtime migrations, and email DNS.</p>
+        <button class="tilt-card tilt-3d" type="button" data-cap="3" aria-pressed="false">
+          <span class="tilt-num" data-num="04">04</span>
+          <span class="tilt-name" data-i18n="s3.t">Manage &amp; Care</span>
+          <span class="tilt-desc" data-i18n="s3.s">Off-site backups, zero-downtime migrations, and email DNS.</span>
         </button>
       </div>
     </div>
@@ -883,26 +925,26 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="kicker" data-i18n="process.kicker">03 — Process</span>
-        <h2 class="sec-h" data-i18n="process.h">Four clear steps to launch.</h2>
+        <h2 class="sec-h" data-i18n="process.h">Four steps from scope to launch.</h2>
       </div>
       <div class="proc-rail reveal">
         <article class="proc-step">
-          <div class="proc-n">01</div>
+          <div class="proc-n" data-num="01">01</div>
           <h3 data-i18n="p1.t">Scope</h3>
           <p data-i18n="p1.d">We agree on what the site or plugin must do, who it serves, and a clear definition of done.</p>
         </article>
         <article class="proc-step">
-          <div class="proc-n">02</div>
+          <div class="proc-n" data-num="02">02</div>
           <h3 data-i18n="p2.t">Build</h3>
           <p data-i18n="p2.d">WordPress configured on staging, custom theme or plugin code written, and Arabic RTL verified.</p>
         </article>
         <article class="proc-step">
-          <div class="proc-n">03</div>
+          <div class="proc-n" data-num="03">03</div>
           <h3 data-i18n="p3.t">Launch</h3>
           <p data-i18n="p3.d">DNS cutover, SSL, authenticated email records, speed checks, and desktop/mobile QA.</p>
         </article>
         <article class="proc-step">
-          <div class="proc-n">04</div>
+          <div class="proc-n" data-num="04">04</div>
           <h3 data-i18n="p4.t">Care</h3>
           <p data-i18n="p4.d">Scheduled backups, updates, and rapid fixes after launch so the site stays dependable.</p>
         </article>
@@ -936,7 +978,7 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
           <article class="exp-card now">
             <div class="exp-top"><h3 data-i18n="e1.role">WordPress Developer &amp; Site Manager</h3><span class="exp-badge" data-i18n="e1.now">Current</span></div>
             <p class="exp-org" data-i18n="e1.org">Freelance · paid client projects</p>
-            <p class="exp-desc" data-i18n="e1.desc">Setup to launch, custom plugins and hooks, then keeping sites updated, backed up, and fast. Seven paying clients delivered so far.</p>
+            <p class="exp-desc" data-i18n="e1.desc">Setup to launch, custom plugins and hooks, then keeping sites updated, backed up, and fast. Seven paid projects completed so far.</p>
           </article>
           <article class="exp-card">
             <div class="exp-top"><h3 data-i18n="e2.role">IT &amp; Network Support</h3></div>
@@ -987,6 +1029,7 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
       <a href="#capabilities" data-i18n="nav.services">Capabilities</a>
       <a href="#about" data-i18n="nav.about">About</a>
       <a class="wa-link" href="https://wa.me/201274757241" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://github.com/Abdelrahman-W" target="_blank" rel="noopener">GitHub</a>
       <a href="#top" data-i18n="ft.top">Back to top ↑</a>
     </div>
   </div>
@@ -1001,12 +1044,12 @@ html[lang="ar"] .cv-note{font-family:var(--fa);font-size:11px}
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
           <span data-i18n="cv.download">Download PDF</span>
         </a>
-        <button class="cv-close" id="cvClose" type="button" aria-label="Close CV viewer">
+        <button class="cv-close" id="cvClose" type="button" aria-label="Close CV viewer" data-i18n-aria="aria.closeCv">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
         </button>
       </div>
     </div>
-    <iframe class="cv-frame" id="cvFrame" title="Abdelrahman Waleed CV"></iframe>
+    <iframe class="cv-frame" id="cvFrame" title="Abdelrahman Waleed CV" data-i18n-title="cv.frame"></iframe>
     <div class="cv-note">
       <span data-i18n="cv.note">If the preview does not load on your device, use Download PDF.</span>
       <span>abdelrahman959@gmail.com</span>
@@ -1021,8 +1064,8 @@ var I18N = {
     'nav.work': 'Work', 'nav.services': 'Capabilities', 'nav.process': 'Process', 'nav.about': 'About', 'nav.contact': 'Contact', 'nav.talk': "Let's talk",
     'hero.status': 'Available for work · WordPress & Plugins',
     'hero.statusSub': 'Suez, Egypt · GMT+2',
-    'hero.title': 'WordPress websites &amp; plugins crafted with precision.',
-    'hero.lede': 'From bare hosting, DNS and Linux servers to custom plugins and live bilingual storefronts — five production sites and seven paying clients delivered.',
+    'hero.title': '<span class="vh">Abdelrahman Waleed</span> WordPress sites &amp; the plugins behind them.',
+    'hero.lede': 'From bare hosting, DNS and Linux servers to custom plugins and bilingual storefronts — five live sites and seven paying clients so far.',
     'hero.cta1': 'Explore showcase', 'hero.cta3': 'WhatsApp', 'hero.cta4': 'View CV',
     'cv.title': 'Curriculum Vitae', 'cv.download': 'Download PDF',
     'cv.note': 'If the preview does not load on your device, use Download PDF.',
@@ -1033,7 +1076,7 @@ var I18N = {
     'cf3.t': 'Tamayoz — Learning Platform',
     'cf4.t': 'Screen EG — Digital Signage Catalogue',
     'work.kicker': '01 — Selected Work',
-    'work.h': 'Live websites in production.',
+    'work.h': 'Live WordPress builds.',
     'work.sub': 'Five WordPress builds across digital commerce, local services, multi-vendor marketplaces, e-learning, and hardware catalogues.',
     'w1.kind': '01 · Agency & Digital Store',
     'w1.ds': 'Agency website plus a bilingual digital-product store. WooCommerce catalogue, instant digital delivery, and an Arabic/English storefront.',
@@ -1048,12 +1091,12 @@ var I18N = {
     'work.visit': 'Visit eg-app.com', 'work.visit2': 'Visit nagafastore.com', 'work.visit3': 'Visit farha.wuaze.com', 'work.visit4': 'Visit tamayoz.wuaze.com', 'work.visit5': 'Visit screen.eg-app.com',
     'svc.kicker': '02 — Capabilities',
     'svc.h': 'Everything from server to plugin.',
-    'svc.sub': 'Explore how I build, extend, rescue, and maintain production WordPress platforms.',
+    'svc.sub': 'How I build, extend, fix and maintain WordPress platforms that are already live.',
     's1.t': 'Build & Launch', 's1.s': 'Full setup from blank hosting to a live bilingual site.',
     's4.t': 'Custom Plugins', 's4.s': 'PHP plugins, WooCommerce hooks, and ACF schemas.',
     's2.t': 'Fix & Rescue', 's2.s': 'HTTP 500 errors, plugin conflicts, and malware cleanup.',
     's3.t': 'Manage & Care', 's3.s': 'Off-site backups, zero-downtime migrations, and email DNS.',
-    'process.kicker': '03 — Process', 'process.h': 'Four clear steps to launch.',
+    'process.kicker': '03 — Process', 'process.h': 'Four steps from scope to launch.',
     'p1.t': 'Scope', 'p1.d': 'We agree on what the site or plugin must do, who it serves, and a clear definition of done.',
     'p2.t': 'Build', 'p2.d': 'WordPress configured on staging, custom theme or plugin code written, and Arabic RTL verified.',
     'p3.t': 'Launch', 'p3.d': 'DNS cutover, SSL, authenticated email records, speed checks, and desktop/mobile QA.',
@@ -1066,7 +1109,7 @@ var I18N = {
     'f.lang': 'Languages', 'f.langv': 'Arabic · English (B2)',
     'f.status': 'Status', 'f.statusv': 'Open to new roles',
     'e1.role': 'WordPress Developer & Site Manager', 'e1.now': 'Current', 'e1.org': 'Freelance · paid client projects',
-    'e1.desc': 'Setup to launch, custom plugins and hooks, then keeping sites updated, backed up, and fast. Seven paying clients delivered so far.',
+    'e1.desc': 'Setup to launch, custom plugins and hooks, then keeping sites updated, backed up, and fast. Seven paid projects completed so far.',
     'e2.role': 'IT & Network Support', 'e2.org': 'Small businesses & home networks',
     'e2.desc': 'Routers, LAN topology, TCP/IP, DNS and DHCP troubleshooting, plus PC hardware and OS fixes.',
     'e4.role': 'Systems & Local AI Lab', 'e4.org': 'Personal lab · Debian · Samba · AdGuard Home',
@@ -1077,18 +1120,24 @@ var I18N = {
     'ct.h': "Let's talk about your next site.",
     'ct.sub': 'Open to a full-time WordPress / IT ops role and to selected freelance projects. Reach out directly and tell me what you need.',
     'ct.wa': 'Message on WhatsApp', 'ct.email': 'Send email', 'ct.cv': 'Download CV', 'ct.loc': 'Suez, Egypt',
-    'ft.top': 'Back to top ↑'
+    'ft.top': 'Back to top ↑',
+    'skip': 'Skip to content',
+    'aria.theme': 'Toggle theme', 'aria.menu': 'Menu', 'aria.prev': 'Previous project', 'aria.next': 'Next project', 'aria.closeCv': 'Close CV viewer',
+    'aria.primary': 'Primary navigation', 'aria.mobile': 'Mobile menu', 'aria.select': 'Select project',
+    'cv.frame': 'Abdelrahman Waleed CV',
+    'cf.pause': 'Pause slideshow', 'cf.resume': 'Play slideshow',
+    'cap.note': 'Illustrative sample output'
   },
   ar: {
     'meta.title': 'عبدالرحمن وليد — مطوّر مواقع وإضافات ووردبريس',
     'nav.work': 'الأعمال', 'nav.services': 'القدرات', 'nav.process': 'طريقة العمل', 'nav.about': 'نبذة', 'nav.contact': 'تواصل', 'nav.talk': 'لنتحدث',
     'hero.status': 'متاح للعمل · مواقع وإضافات ووردبريس',
     'hero.statusSub': 'السويس، مصر · GMT+2',
-    'hero.title': 'مواقع وإضافات ووردبريس مصممة بدقة استوديو.',
-    'hero.lede': 'من الاستضافة وDNS وسيرفرات Linux حتى الإضافات المخصصة والمتاجر ثنائية اللغة — خمسة مواقع حيّة وسبعة عملاء مدفوعون',
+    'hero.title': '<span class="vh">عبدالرحمن وليد</span> مواقع ووردبريس وإضافاتها المخصصة.',
+    'hero.lede': 'من الاستضافة و\u2068DNS\u2069 وسيرفرات \u2068Linux\u2069 حتى الإضافات المخصصة والمتاجر ثنائية اللغة — خمسة مواقع حيّة وسبعة مشاريع مدفوعة.',
     'hero.cta1': 'استكشف الأعمال', 'hero.cta3': 'واتساب', 'hero.cta4': 'عرض السيرة',
     'cv.title': 'السيرة الذاتية', 'cv.download': 'تحميل PDF',
-    'cv.note': 'لو المعاينة مش ظاهرة على جهازك، استخدم تحميل PDF.',
+    'cv.note': 'إذا لم تظهر المعاينة على جهازك، استخدم زر تحميل PDF.',
     'stage.open': 'زيارة الموقع ↗',
     'cf0.t': 'Eg App — وكالة ومتجر رقمي',
     'cf1.t': 'Nagafa Store — خدمات ومحتوى عربي',
@@ -1096,67 +1145,73 @@ var I18N = {
     'cf3.t': 'تميّز — منصة تعليمية',
     'cf4.t': 'Screen EG — كتالوج شاشات رقمية',
     'work.kicker': '٠١ — أعمال مختارة',
-    'work.h': 'مواقع حيّة في الإنتاج الفعلي.',
+    'work.h': 'مواقع ووردبريس حيّة.',
     'work.sub': 'خمسة مشاريع ووردبريس: تجارة رقمية، خدمات محلية، أسواق متعددة البائعين، تعليم إلكتروني، وكتالوج أجهزة.',
     'w1.kind': '٠١ · وكالة ومتجر رقمي',
     'w1.ds': 'موقع وكالة ومتجر منتجات رقمية ثنائي اللغة. كتالوج WooCommerce وتسليم رقمي فوري وواجهة عربية/إنجليزية.',
-    'w2.kind': '٠٢ · أعمال خدمات ومحتوى',
+    'w2.kind': '٠٢ · شركة خدمات ومركز محتوى',
     'w2.ds': 'موقع ووردبريس لشركة تنظيف وتركيب وصيانة نجف. صفحات خدمات ومركز مقالات عربي وتحسين محركات بحث محلي واتصال مباشر وحجز عبر واتساب.',
     'w3.kind': '٠٣ · سوق خدمات أفراح',
     'w3.ds': 'منصة متعددة البائعين لقاعات الأفراح ومقدمي الخدمات. لوحات تحكم للبائعين وحجوزات وفلترة حسب الموقع.',
     'w4.kind': '٠٤ · منصة تعليمية',
-    'w4.ds': 'دورات للمناهج الخليجية — دروس تفاعلية واختبارات موقوتة ولوحات تقدم للطلاب.',
+    'w4.ds': 'دورات للمناهج الخليجية — دروس تفاعلية واختبارات محدّدة الوقت ولوحات تحكم للطلاب مع تتبّع التقدم.',
     'w5.kind': '٠٥ · شاشات رقمية',
     'w5.ds': 'كتالوج منتجات لشاشات العرض الرقمية والأجهزة التجارية الشفافة مع مواصفات تقنية ثنائية اللغة.',
-    'work.visit': 'زيارة eg-app.com', 'work.visit2': 'زيارة nagafastore.com', 'work.visit3': 'زيارة farha.wuaze.com', 'work.visit4': 'زيارة tamayoz.wuaze.com', 'work.visit5': 'زيارة screen.eg-app.com',
+    'work.visit': 'زيارة \u2068eg-app.com\u2069', 'work.visit2': 'زيارة \u2068nagafastore.com\u2069', 'work.visit3': 'زيارة \u2068farha.wuaze.com\u2069', 'work.visit4': 'زيارة \u2068tamayoz.wuaze.com\u2069', 'work.visit5': 'زيارة \u2068screen.eg-app.com\u2069',
     'svc.kicker': '٠٢ — القدرات',
     'svc.h': 'كل شيء من السيرفر حتى الإضافة.',
-    'svc.sub': 'استكشف كيف أبني وأوسّع وأنقذ وأدير منصات ووردبريس في الإنتاج.',
+    'svc.sub': 'كيف أبني منصات ووردبريس وأطوّرها وأصلحها وأديرها وهي عاملة بالفعل.',
     's1.t': 'بناء وإطلاق', 's1.s': 'إعداد كامل من استضافة فارغة لموقع ثنائي اللغة حيّ.',
     's4.t': 'إضافات مخصصة', 's4.s': 'إضافات PHP وتعديلات WooCommerce وهياكل ACF.',
-    's2.t': 'إصلاح وإنقاذ', 's2.s': 'أخطاء 500 وتعارض الإضافات وتنظيف الاختراقات.',
+    's2.t': 'إصلاح واستعادة', 's2.s': 'أخطاء 500 وتعارض الإضافات وتنظيف الاختراقات.',
     's3.t': 'إدارة وصيانة', 's3.s': 'نسخ احتياطي خارجي ونقل بدون توقف وبريد موثق.',
-    'process.kicker': '٠٣ — طريقة العمل', 'process.h': 'أربع خطوات واضحة للإطلاق.',
+    'process.kicker': '٠٣ — طريقة العمل', 'process.h': 'أربع خطوات من تحديد النطاق للإطلاق.',
     'p1.t': 'تحديد النطاق', 'p1.d': 'نتفق على ما يجب أن يقدمه الموقع أو الإضافة، ولمن يخدم، ومعيار التسليم الواضح.',
     'p2.t': 'البناء', 'p2.d': 'ضبط ووردبريس على بيئة تجريبية، كتابة القالب أو الإضافة المخصصة، وتدقيق RTL.',
     'p3.t': 'الإطلاق', 'p3.d': 'ربط DNS وSSL وسجلات البريد الموثقة وفحص السرعة والمراجعة على كل الشاشات.',
     'p4.t': 'المتابعة', 'p4.d': 'نسخ احتياطي مجدول وتحديثات وإصلاحات سريعة بعد الإطلاق ليبقى الموقع مستقرًا.',
     'about.kicker': '٠٤ — الخلفية', 'about.h': 'من ستعمل معه.',
     'about.p1': 'أنا عبدالرحمن — مطوّر مواقع وإضافات ووردبريس ومتخصص IT من السويس، مصر. أعمل مباشرة مع أصحاب الأعمال: بلا وسطاء، بلا مواعيد مبهمة.',
-    'about.p2': 'أعمل عبر دورة حياة الموقع كاملة: سيرفرات Debian وDNS/DHCP وSamba وAdGuard Home في مختبر خاص، إلى جانب تطوير إضافات PHP مخصصة. تشغيل أنظمة حرجة بميناء دولي علمني البقاء منهجيًا تحت الضغط.',
+    'about.p2': 'أعمل عبر دورة حياة الموقع كاملة: سيرفرات Debian وDNS/DHCP وSamba وAdGuard Home في مختبر خاص، إلى جانب تطوير إضافات PHP مخصصة. تشغيل أنظمة حرجة بميناء دولي علمني أن أبقى منهجيًا تحت الضغط.',
     'f.base': 'المقر', 'f.basev': 'السويس، مصر (GMT+2)',
-    'f.focus': 'التخصص', 'f.focusv': 'ووردبريس، الإضافات وIT',
+    'f.focus': 'التخصص', 'f.focusv': 'ووردبريس والإضافات و\u2068IT\u2069',
     'f.lang': 'اللغات', 'f.langv': 'العربية · الإنجليزية (B2)',
     'f.status': 'الحالة', 'f.statusv': 'متاح لفرصة جديدة',
     'e1.role': 'مطوّر ومدير مواقع ووردبريس', 'e1.now': 'حاليًا', 'e1.org': 'عمل حر · مشاريع مدفوعة',
-    'e1.desc': 'من الإعداد للإطلاق وتطوير الإضافات المخصصة، ثم إبقاء المواقع محدّثة ومنسوخة وسريعة. سبعة عملاء مكتملون حتى الآن.',
+    'e1.desc': 'من الإعداد للإطلاق وتطوير الإضافات المخصصة، ثم إبقاء المواقع محدّثة ومنسوخة وسريعة. أنجزت سبعة مشاريع مدفوعة حتى الآن.',
     'e2.role': 'دعم IT وشبكات', 'e2.org': 'شركات صغيرة وشبكات منزلية',
     'e2.desc': 'راوترات وتخطيط شبكات LAN واستكشاف أعطال TCP/IP وDNS وDHCP، مع صيانة أجهزة الكمبيوتر وأنظمة التشغيل.',
     'e4.role': 'مختبر الأنظمة والذكاء الاصطناعي المحلي', 'e4.org': 'مختبر شخصي · Debian · Samba · AdGuard Home',
     'e4.desc': 'سيرفر Debian مستضاف ذاتيًا مع مشاركة ملفات Samba وفلترة DNS على مستوى الشبكة عبر AdGuard Home، ونشر نماذج LLM محلية للتجربة والاستنتاج بدون إنترنت.',
     'e3.role': 'مشغّل غرفة تحكم', 'e3.org': 'موانئ دبي — ميناء السخنة',
-    'e3.desc': 'مراقبة كاميرات المراقبة وأنظمة التحكم بالدخول والسلامة في بيئة ميناء دولي حيّ.',
+    'e3.desc': 'مراقبة الكاميرات وأنظمة التحكم بالدخول والسلامة في بيئة ميناء دولي حيّ.',
     'ct.badge': 'متاح للعمل',
     'ct.h': 'لنتحدث عن موقعك القادم.',
-    'ct.sub': 'متاح لوظيفة بدوام كامل في ووردبريس أو تشغيل الأنظمة، وكذلك لمشاريع مختارة. تواصل مباشرة وأخبرني بما تحتاجه.',
-    'ct.wa': 'رسالة واتساب', 'ct.email': 'إرسال إيميل', 'ct.cv': 'تحميل السيرة الذاتية', 'ct.loc': 'السويس، مصر',
-    'ft.top': 'أعلى الصفحة ↑'
+    'ct.sub': 'متاح لوظيفة بدوام كامل في ووردبريس أو تشغيل الأنظمة، وكذلك لبعض المشاريع. تواصل مباشرة وأخبرني بما تحتاجه.',
+    'ct.wa': 'رسالة واتساب', 'ct.email': 'إرسال بريد', 'ct.cv': 'تحميل السيرة', 'ct.loc': 'السويس، مصر',
+    'ft.top': 'أعلى الصفحة ↑',
+    'skip': 'تخطي إلى المحتوى',
+    'aria.theme': 'تبديل المظهر', 'aria.menu': 'القائمة', 'aria.prev': 'المشروع السابق', 'aria.next': 'المشروع التالي', 'aria.closeCv': 'إغلاق عارض السيرة',
+    'aria.primary': 'التنقل الأساسي', 'aria.mobile': 'قائمة الموبايل', 'aria.select': 'اختيار مشروع',
+    'cv.frame': 'السيرة الذاتية لعبدالرحمن وليد',
+    'cf.pause': 'إيقاف التبديل التلقائي', 'cf.resume': 'تشغيل التبديل التلقائي',
+    'cap.note': 'نموذج توضيحي للمخرجات'
   }
 };
 
 var CAPS = [
   {
-    badge: '01 · BUILD & LAUNCH',
+    badge: '01 · BUILD & LAUNCH', badge_ar: '٠١ · البناء والإطلاق',
     t_en: 'End-to-End Architecture', t_ar: 'بناء وإطلاق متكامل',
     d_en: 'Hosting, DNS, Cloudflare, WordPress setup, theme architecture, and WooCommerce or Dokan configured around your business — shipped to a live domain you own.',
     d_ar: 'الدومين وDNS وCloudflare وتثبيت ووردبريس وإعداد القالب ومتاجر WooCommerce أو Dokan حسب نشاطك — على دومين تملكه بالكامل.',
     pts_en: ['Domain, DNS & Cloudflare SSL', 'WooCommerce & Dokan stores', 'Native Arabic RTL & English'],
     pts_ar: ['الدومين وDNS وCloudflare SSL', 'متاجر WooCommerce وأسواق Dokan', 'واجهة عربية RTL وإنجليزية متزامنة'],
     file: 'stack-config.sh', status: 'LIVE READY',
-    code: '$ setup --domain=client.com --edge=cloudflare\n[✓] SSL Full (Strict) active\n[✓] WordPress core + hardened wp-config.php\n[✓] WooCommerce + RTL locale configured\n[✓] Deployed to production URL'
+    code: '$ setup --domain=client.com --edge=cloudflare\n[✓] SSL enabled\n[✓] WordPress core + hardened wp-config.php\n[✓] WooCommerce + RTL locale configured\n[✓] Deployed to live URL'
   },
   {
-    badge: '02 · CUSTOM PLUGINS',
+    badge: '02 · CUSTOM PLUGINS', badge_ar: '٠٢ · إضافات مخصصة',
     t_en: 'Custom Plugins & Hooks', t_ar: 'تطوير إضافات مخصصة وHooks',
     d_en: 'Bespoke WordPress plugins, WooCommerce checkout & shipping hooks, ACF data schemas, and lightweight Gutenberg blocks without page-builder bloat.',
     d_ar: 'تطوير إضافات ووردبريس مخصصة، تعديلات الدفع والشحن في WooCommerce، هياكل ACF، ومكونات Gutenberg خفيفة بدون تضخم.',
@@ -1166,7 +1221,7 @@ var CAPS = [
     code: "<?php\nadd_action( 'woocommerce_order_completed', function ( $id ) {\n  $order = wc_get_order( $id );\n  aw_deliver_digital_assets( $order );\n} );"
   },
   {
-    badge: '03 · FIX & RESCUE',
+    badge: '03 · FIX & RESCUE', badge_ar: '٠٣ · الإصلاح والاستعادة',
     t_en: 'Debugging & Recovery', t_ar: 'تشخيص وإصلاح الأعطال',
     d_en: 'White screen of death, HTTP 500 errors, hacked files, broken checkouts, or sluggish queries. I isolate root causes in logs and PHP — not just symptoms.',
     d_ar: 'الشاشة البيضاء، أخطاء 500، الملفات المخترقة، تعطل الدفع أو بطء الاستعلامات. أحدد السبب الجذري في السجلات وPHP.',
@@ -1176,14 +1231,14 @@ var CAPS = [
     code: '[!] Detected PHP Fatal error in legacy plugin\n[✓] Isolated offending hook & patched safely\n[✓] Verified wp-includes checksums (clean)\n[✓] Checkout & caching verified -> HTTP 200 OK'
   },
   {
-    badge: '04 · MANAGE & CARE',
+    badge: '04 · MANAGE & CARE', badge_ar: '٠٤ · الإدارة والصيانة',
     t_en: 'Operations & Maintenance', t_ar: 'الإدارة والصيانة المستمرة',
     d_en: 'Automated off-site backups, zero-downtime migrations, SSL, staged updates, and authenticated business email (DKIM / SPF / DMARC).',
     d_ar: 'نسخ احتياطي تلقائي خارجي، نقل بدون توقف، شهادات SSL، تحديثات مختبرة، وبريد موثق (DKIM / SPF / DMARC).',
     pts_en: ['Daily encrypted off-site backups', 'Zero-downtime host migrations', 'Authenticated email (SPF / DKIM / DMARC)'],
     pts_ar: ['نسخ احتياطي يومي مشفر خارج السيرفر', 'نقل استضافة بدون توقف للموقع', 'توثيق البريد الإلكتروني SPF / DKIM / DMARC'],
     file: 'ops-health.status', status: 'HEALTHY',
-    code: 'BACKUPS    :: Daily off-site encrypted\nMIGRATION  :: Zero-downtime DNS cutover\nEMAIL AUTH :: SPF + DKIM + DMARC PASS\nUPTIME     :: Monitored 24/7'
+    code: 'BACKUPS    :: Daily off-site encrypted\nMIGRATION  :: Zero-downtime DNS cutover\nEMAIL AUTH :: SPF + DKIM + DMARC PASS\nUPTIME     :: Checked after deploys'
   }
 ];
 
@@ -1216,7 +1271,7 @@ var CAPS = [
     var pts = [];
     var W = 0, H = 0, mx = 0, my = 0;
     function resizeCanvas() {
-      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var dpr = 1; /* the starfield is soft; 1x saves fill-rate on phones */
       W = window.innerWidth; H = window.innerHeight;
       canvas.width = W * dpr; canvas.height = H * dpr;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -1239,10 +1294,15 @@ var CAPS = [
       my = (e.clientY / (H || 1) - 0.5) * 20;
     });
     resizeCanvas();
+    var heroVisible = true;
+    var heroEl = document.getElementById('top');
+    if ('IntersectionObserver' in window && heroEl) {
+      new IntersectionObserver(function (en) { heroVisible = en[0].isIntersecting; }, { threshold: 0 }).observe(heroEl);
+    }
     var lastFrame = 0;
     (function drawSpace(t) {
       requestAnimationFrame(drawSpace);
-      if (document.hidden) return;
+      if (document.hidden || !heroVisible) return;
       if (t - lastFrame < 33) return; /* cap at ~30fps to save battery */
       lastFrame = t;
       ctx.clearRect(0, 0, W, H);
@@ -1271,23 +1331,30 @@ var CAPS = [
 
   function renderCoverflow(idx) {
     activeCf = (idx + cfCards.length) % cfCards.length;
-    var isMob = window.innerWidth < 680;
+    var isMob = window.innerWidth < 640;
+    var rtl = root.dir === 'rtl' ? -1 : 1;
     var spread = isMob ? 190 : 310;
     cfCards.forEach(function (card, i) {
       var offset = i - activeCf;
       if (offset > 2) offset -= cfCards.length;
       if (offset < -2) offset += cfCards.length;
       var abs = Math.abs(offset);
-      var x = offset * spread;
+      var x = offset * spread * rtl;
       var z = -abs * (isMob ? 130 : 180);
-      var rotY = offset * (isMob ? -18 : -26);
+      var rotY = offset * (isMob ? -18 : -26) * rtl;
       var scale = offset === 0 ? 1 : Math.max(0.72, 1 - abs * 0.14);
       card.style.transform = 'translate3d(calc(-50% + ' + x + 'px), 0, ' + z + 'px) rotateY(' + rotY + 'deg) scale(' + scale + ')';
       card.style.zIndex = 20 - abs;
       card.style.opacity = abs > 2 ? 0 : (offset === 0 ? 1 : (abs === 1 ? 0.62 : 0.28));
       card.classList.toggle('is-center', offset === 0);
+      card.setAttribute('aria-hidden', offset !== 0 ? 'true' : 'false');
+      var cta = card.querySelector('.cflow-cta');
+      if (cta) cta.tabIndex = offset === 0 ? 0 : -1;
     });
-    cfPills.forEach(function (p, i) { p.classList.toggle('on', i === activeCf); });
+    cfPills.forEach(function (p, i) {
+      p.classList.toggle('on', i === activeCf);
+      if (i === activeCf) p.setAttribute('aria-current', 'true'); else p.removeAttribute('aria-current');
+    });
   }
   cfCards.forEach(function (c, i) {
     c.addEventListener('click', function (e) {
@@ -1303,25 +1370,53 @@ var CAPS = [
   document.getElementById('cfPrev').addEventListener('click', function () { renderCoverflow(activeCf - 1); });
   document.getElementById('cfNext').addEventListener('click', function () { renderCoverflow(activeCf + 1); });
   if (cflowStage) {
-    cflowStage.addEventListener('mouseenter', function () { cfPaused = true; });
-    cflowStage.addEventListener('mouseleave', function () { cfPaused = false; });
+    var resumeTimer = 0;
+    function pauseCf() { cfPaused = true; clearTimeout(resumeTimer); }
+    function resumeCf(delay) {
+      clearTimeout(resumeTimer);
+      resumeTimer = setTimeout(function () { cfPaused = false; }, delay || 0);
+    }
+    cflowStage.addEventListener('mouseenter', pauseCf);
+    cflowStage.addEventListener('mouseleave', function () { resumeCf(0); });
+    cflowStage.addEventListener('focusin', pauseCf);
+    cflowStage.addEventListener('focusout', function (e) {
+      if (e.relatedTarget && cflowStage.contains(e.relatedTarget)) return;
+      resumeCf(0);
+    });
 
     /* touch: swipe to flip, tap a side card to bring it to the center */
     var tStartX = null, tStartY = null;
     cflowStage.addEventListener('touchstart', function (e) {
-      if (e.touches.length !== 1) { tStartX = null; return; }
+      if (e.touches.length !== 1 || e.target.closest('.stage-pills')) { tStartX = null; return; }
       tStartX = e.touches[0].clientX;
       tStartY = e.touches[0].clientY;
+      pauseCf();
     }, { passive: true });
     cflowStage.addEventListener('touchend', function (e) {
+      resumeCf(8000);
       if (tStartX === null) return;
       var dx = e.changedTouches[0].clientX - tStartX;
       var dy = e.changedTouches[0].clientY - tStartY;
       tStartX = null;
       if (Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy) * 1.3) {
-        renderCoverflow(activeCf + (dx < 0 ? 1 : -1));
+        renderCoverflow(activeCf + (dx < 0 ? 1 : -1) * (root.dir === 'rtl' ? -1 : 1));
       }
     }, { passive: true });
+  }
+
+  /* manual pause / play */
+  var cfPauseBtn = document.getElementById('cfPause');
+  var cfPauseIcon = document.getElementById('cfPauseIcon');
+  var cfPausedManual = false;
+  var PAUSE_ICON = '<rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>';
+  var PLAY_ICON = '<path d="M7 4.8v14.4L19.2 12z"/>';
+  if (cfPauseBtn) {
+    cfPauseBtn.addEventListener('click', function () {
+      cfPausedManual = !cfPausedManual;
+      cfPauseIcon.innerHTML = cfPausedManual ? PLAY_ICON : PAUSE_ICON;
+      var key = cfPausedManual ? 'cf.resume' : 'cf.pause';
+      cfPauseBtn.setAttribute('aria-label', I18N[lang][key] || key);
+    });
   }
   renderCoverflow(0);
   window.addEventListener('resize', function () { renderCoverflow(activeCf); });
@@ -1332,7 +1427,7 @@ var CAPS = [
     }, { threshold: 0.1 }).observe(cflowStage);
   }
   setInterval(function () {
-    if (!cfPaused && stageVisible && !document.hidden && !reduced) renderCoverflow(activeCf + 1);
+    if (!cfPaused && !cfPausedManual && stageVisible && !document.hidden && !reduced) renderCoverflow(activeCf + 1);
   }, 5400);
 
   /* ---------- 3D mouse tilt on .tilt-3d (rAF-batched, no transition while tracking) ---------- */
@@ -1373,7 +1468,7 @@ var CAPS = [
   function renderCap(idx) {
     activeCap = idx;
     var c = CAPS[idx];
-    capBadge.textContent = c.badge;
+    capBadge.textContent = lang === 'ar' ? c.badge_ar : c.badge;
     capTitle.textContent = lang === 'ar' ? c.t_ar : c.t_en;
     capDesc.textContent = lang === 'ar' ? c.d_ar : c.d_en;
     var pts = lang === 'ar' ? c.pts_ar : c.pts_en;
@@ -1381,19 +1476,38 @@ var CAPS = [
     capTermFile.textContent = c.file;
     capTermStatus.textContent = c.status;
     capTermCode.textContent = c.code;
-    capBtns.forEach(function (b, i) { b.classList.toggle('on', i === idx); });
+    capBtns.forEach(function (b, i) {
+      b.classList.toggle('on', i === idx);
+      b.setAttribute('aria-pressed', i === idx ? 'true' : 'false');
+    });
   }
   capBtns.forEach(function (b) {
     var i = parseInt(b.getAttribute('data-cap'), 10);
-    b.addEventListener('click', function () { renderCap(i); });
+    b.addEventListener('click', function () {
+      renderCap(i);
+      if (window.innerWidth < 980) {
+        var st = document.querySelector('.cap-stage');
+        if (st) st.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
     b.addEventListener('mouseenter', function () { renderCap(i); });
   });
 
   /* ---------- language ---------- */
+  var arFontLoaded = false;
+  function loadArabicFont() {
+    if (arFontLoaded) return;
+    arFontLoaded = true;
+    var l = document.createElement('link');
+    l.rel = 'stylesheet';
+    l.href = 'https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap';
+    document.head.appendChild(l);
+  }
   function applyLang(l) {
     lang = l === 'ar' ? 'ar' : 'en';
     root.lang = lang;
     root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    if (lang === 'ar') loadArabicFont();
     var dict = I18N[lang];
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       var v = dict[el.getAttribute('data-i18n')];
@@ -1403,15 +1517,37 @@ var CAPS = [
       var v = dict[el.getAttribute('data-i18n-html')];
       if (typeof v === 'string') el.innerHTML = v;
     });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function (el) {
+      var v = dict[el.getAttribute('data-i18n-aria')];
+      if (typeof v === 'string') el.setAttribute('aria-label', v);
+    });
+    document.querySelectorAll('[data-i18n-title]').forEach(function (el) {
+      var v = dict[el.getAttribute('data-i18n-title')];
+      if (typeof v === 'string') el.setAttribute('title', v);
+    });
     if (dict['meta.title']) document.title = dict['meta.title'];
     document.getElementById('langTxt').textContent = lang === 'ar' ? 'EN' : 'AR';
     document.getElementById('langBtn').setAttribute('aria-label', lang === 'ar' ? 'Switch to English' : 'التبديل إلى العربية');
+    var cfPauseBtnEl = document.getElementById('cfPause');
+    if (cfPauseBtnEl) {
+      var pk = cfPausedManual ? 'cf.resume' : 'cf.pause';
+      cfPauseBtnEl.setAttribute('aria-label', dict[pk] || pk);
+    }
     var msg = lang === 'ar'
       ? 'مرحبًا عبدالرحمن، اطلعت على موقعك وأود التحدث عن مشروع.'
       : 'Hi Abdelrahman, I saw your portfolio and want to discuss a project.';
     document.querySelectorAll('.wa-link').forEach(function (a) {
       a.href = 'https://wa.me/201274757241?text=' + encodeURIComponent(msg);
     });
+    var cfPrevEl = document.getElementById('cfPrev');
+    var cfNextEl = document.getElementById('cfNext');
+    if (cfPrevEl) cfPrevEl.textContent = lang === 'ar' ? '→' : '←';
+    if (cfNextEl) cfNextEl.textContent = lang === 'ar' ? '←' : '→';
+    document.querySelectorAll('[data-num]').forEach(function (el) {
+      var n = el.getAttribute('data-num');
+      el.textContent = lang === 'ar' ? n.replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }) : n;
+    });
+    if (cfCards.length) renderCoverflow(activeCf);
     renderCap(activeCap);
     try { localStorage.setItem('aw_lang', lang); } catch (e) {}
   }
@@ -1423,20 +1559,43 @@ var CAPS = [
   });
 
   /* ---------- copy pills ---------- */
+  function trapFocus(container, e) {
+    if (e.key !== 'Tab') return;
+    var f = container.querySelectorAll('a[href],button:not([disabled]),iframe,[tabindex]:not([tabindex="-1"])');
+    if (!f.length) return;
+    var first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  }
   document.querySelectorAll('.copy-pill').forEach(function (pill) {
     var txtEl = pill.querySelector('.copy-txt');
     var original = txtEl.textContent;
-    pill.addEventListener('click', function () {
-      var val = pill.getAttribute('data-copy');
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(val).catch(function () {});
-      }
-      pill.classList.add('copied');
-      txtEl.textContent = lang === 'ar' ? 'تم النسخ ✓' : 'Copied ✓';
+    function flash(text, cls) {
+      pill.classList.add(cls);
+      txtEl.textContent = text;
       setTimeout(function () {
-        pill.classList.remove('copied');
+        pill.classList.remove(cls);
         txtEl.textContent = original;
       }, 1800);
+    }
+    pill.addEventListener('click', function () {
+      var val = pill.getAttribute('data-copy');
+      function done() { flash(lang === 'ar' ? 'تم النسخ ✓' : 'Copied ✓', 'copied'); }
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = val;
+        ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        if (ok) done();
+        else flash(lang === 'ar' ? 'تعذر النسخ' : 'Copy failed', 'failed');
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(val).then(done, fallback);
+      } else fallback();
     });
   });
 
@@ -1445,6 +1604,13 @@ var CAPS = [
   var cvFrame = document.getElementById('cvFrame');
   var cvLastFocus = null;
   var cvLoaded = false;
+  var cvRegions = [document.querySelector('header'), document.querySelector('main'), document.querySelector('footer'), document.getElementById('drawer'), document.querySelector('.skip')];
+  function setPageInert(on) {
+    cvRegions.forEach(function (r) {
+      if (!r) return;
+      if (on) r.setAttribute('inert', ''); else r.removeAttribute('inert');
+    });
+  }
   function openCv() {
     cvLastFocus = document.activeElement;
     if (!cvLoaded) {
@@ -1454,18 +1620,21 @@ var CAPS = [
     cvModal.classList.add('open');
     cvModal.setAttribute('aria-hidden', 'false');
     document.body.classList.add('lock');
+    setPageInert(true);
     document.getElementById('cvClose').focus();
   }
   function closeCv() {
     cvModal.classList.remove('open');
-    cvModal.setAttribute('aria-hidden', 'true');
     document.body.classList.remove('lock');
+    setPageInert(false);
     if (cvLastFocus && cvLastFocus.focus) cvLastFocus.focus();
+    cvModal.setAttribute('aria-hidden', 'true');
   }
   document.querySelectorAll('[data-cv-open]').forEach(function (b) {
     b.addEventListener('click', openCv);
   });
   document.getElementById('cvClose').addEventListener('click', closeCv);
+  cvModal.addEventListener('keydown', function (e) { trapFocus(cvModal, e); });
   cvModal.addEventListener('click', function (e) { if (e.target === cvModal) closeCv(); });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && cvModal.classList.contains('open')) closeCv();
@@ -1474,15 +1643,34 @@ var CAPS = [
   /* ---------- drawer ---------- */
   var drawer = document.getElementById('drawer');
   var menuBtn = document.getElementById('menuBtn');
-  function setDrawer(open) {
+  function setDrawer(open, focusBack) {
     drawer.classList.toggle('open', open);
     drawer.setAttribute('aria-hidden', open ? 'false' : 'true');
     menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
     document.body.classList.toggle('lock', open);
+    if (open) {
+      var first = drawer.querySelector('a');
+      if (first) first.focus();
+    } else if (focusBack !== false) {
+      menuBtn.focus();
+    }
   }
-  menuBtn.addEventListener('click', function () { setDrawer(!drawer.classList.contains('open')); });
-  drawer.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setDrawer(false); }); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setDrawer(false); });
+  drawer.addEventListener('keydown', function (e) { trapFocus(drawer, e); });
+  menuBtn.addEventListener('click', function () { setDrawer(!drawer.classList.contains('open'), true); });
+  drawer.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var href = a.getAttribute('href') || '';
+      var target = href.charAt(0) === '#' ? document.querySelector(href) : null;
+      setDrawer(false, false);
+      if (target) {
+        target.setAttribute('tabindex', '-1');
+        target.focus({ preventScroll: true });
+      }
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && drawer.classList.contains('open')) setDrawer(false, true);
+  });
 
   /* ---------- scroll progress (rAF-throttled) ---------- */
   var progress = document.getElementById('progress');
