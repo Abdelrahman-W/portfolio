@@ -24,7 +24,6 @@ Hero (3D coverflow of live projects) · Selected work · Capabilities · Process
 - **Nagafa Store** — service business and Arabic content hub for chandelier cleaning, installation and maintenance.
 - **Farha** — multi-vendor wedding marketplace (Dokan).
 - **Tamayoz** — learning platform for Gulf curricula (LearnPress).
-- **Screen EG** — digital signage and commercial hardware catalogue.
 
 ## Editing
 
